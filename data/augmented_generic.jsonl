@@ -1,0 +1,471 @@
+{"query": "我最近总是失眠，有什么生活上的办法可以改善吗", "label": "通用知识"}
+{"query": "Java 中 String 为什么是不可变的？", "label": "通用知识"}
+{"query": "解方程 3x + 7 = 22 求 x", "label": "通用知识"}
+{"query": "Linux 的 chmod 755 是什么意思", "label": "通用知识"}
+{"query": "AI 里的过拟合是什么概念，怎么避免", "label": "通用知识"}
+{"query": "百分比计算：一件衣服原价 280 元，打八五折后多少钱", "label": "通用知识"}
+{"query": "为什么天空是蓝色的？", "label": "通用知识"}
+{"query": "运维工作中常说的负载均衡是什么意思", "label": "通用知识"}
+{"query": "10 的阶乘等于多少", "label": "通用知识"}
+{"query": "自学编程应该从哪门语言开始比较好", "label": "通用知识"}
+{"query": "冰箱冷藏室一般调到多少度合适", "label": "通用知识"}
+{"query": "二叉树的先序遍历和中序遍历顺序是什么", "label": "通用知识"}
+{"query": "用 Python 写一个判断质数的函数", "label": "通用知识"}
+{"query": "一个圆柱底面半径 3 厘米高 5 厘米，体积是多少", "label": "通用知识"}
+{"query": "喝咖啡真的会影响睡眠吗", "label": "通用知识"}
+{"query": "0.25 乘以 80 等于多少", "label": "通用知识"}
+{"query": "数据库索引为什么能加快查询速度", "label": "通用知识"}
+{"query": "我这段 Java 代码一直报 NullPointerException，帮忙看看哪里出问题了", "label": "通用知识"}
+{"query": "帮我写个 SQL，查出每个部门工资最高的员工姓名和工资", "label": "通用知识"}
+{"query": "为什么煮饺子要点几次凉水才不容易破", "label": "通用知识"}
+{"query": "JavaScript 里 == 和 === 有什么区别啊", "label": "通用知识"}
+{"query": "写一个前端页面，点击按钮后显示当前时间，要能自动更新", "label": "通用知识"}
+{"query": "1 加到 100 的和是多少，用公式怎么算", "label": "通用知识"}
+{"query": "C语言里指针和数组名是不是一回事", "label": "通用知识"}
+{"query": "用 Python 读取一个 csv 文件并统计每列的平均值，代码怎么写", "label": "通用知识"}
+{"query": "晚上睡觉手机放床头充电会有辐射危害吗", "label": "通用知识"}
+{"query": "这个正则表达式 ^\\d{11}$ 是什么意思", "label": "通用知识"}
+{"query": "帮我写个 Java 方法，判断一个字符串是不是回文", "label": "通用知识"}
+{"query": "为什么冬天静电特别多，怎么减少", "label": "通用知识"}
+{"query": "SQL 里 inner join 和 left join 有啥不同，举个例子", "label": "通用知识"}
+{"query": "Python 报错 IndentationError: unexpected indent 是什么原因", "label": "通用知识"}
+{"query": "一天喝多少水比较合适，运动后要多喝吗", "label": "通用知识"}
+{"query": "帮我写段代码，用冒泡排序把数组从小到大排好", "label": "通用知识"}
+{"query": "前端 CSS 里 position 的 static、relative、absolute 分别怎么用", "label": "通用知识"}
+{"query": "为什么微波炉不能放金属器皿进去加热", "label": "通用知识"}
+{"query": "Java 里 ArrayList 和 LinkedList 有什么区别，什么时候用哪个", "label": "通用知识"}
+{"query": "Linux 下怎么查看某个端口被哪个进程占用了", "label": "通用知识"}
+{"query": "帮我算一下 15% 的 240 是多少", "label": "通用知识"}
+{"query": "解方程 2x + 5 = 17，x 等于多少", "label": "通用知识"}
+{"query": "运维一般需要掌握哪些技能，学习路线怎么规划", "label": "通用知识"}
+{"query": "用 JavaScript 写一个函数，把数组里的重复元素去掉", "label": "通用知识"}
+{"query": "阶乘 6! 等于多少", "label": "通用知识"}
+{"query": "帮我写个 SQL，统计一张表里每个月的订单总数", "label": "通用知识"}
+{"query": "3 的 5 次方是多少", "label": "通用知识"}
+{"query": "Git 里 merge 和 rebase 有什么区别", "label": "通用知识"}
+{"query": "写一个 Python 脚本，遍历目录下所有 txt 文件并统计行数", "label": "通用知识"}
+{"query": "计算机网络里 TCP 和 UDP 的区别是什么", "label": "通用知识"}
+{"query": "一个班 40 人，及格率 85%，及格的有多少人", "label": "通用知识"}
+{"query": "前端里 let、const、var 有什么区别", "label": "通用知识"}
+{"query": "Java 和 C++ 哪个更适合初学者入门？", "label": "通用知识"}
+{"query": "学习数据结构之前要先会什么", "label": "通用知识"}
+{"query": "Python 学完之后应该往哪个方向深入", "label": "通用知识"}
+{"query": "一杯水放冰箱多久能结冰？", "label": "通用知识"}
+{"query": "前端开发需要学哪些东西，从零开始的话", "label": "通用知识"}
+{"query": "AI 训练模型为什么要用 GPU", "label": "通用知识"}
+{"query": "运维转开发难不难", "label": "通用知识"}
+{"query": "内存和硬盘有什么区别，外行人怎么理解", "label": "通用知识"}
+{"query": "用 Python 怎么把字符串反转过来", "label": "通用知识"}
+{"query": "什么是哈希表，为什么查找快", "label": "通用知识"}
+{"query": "煮鸡蛋要煮几分钟才熟", "label": "通用知识"}
+{"query": "学 Linux 命令有没有必要背下来", "label": "通用知识"}
+{"query": "Java 里的多态是什么意思，举个例子", "label": "通用知识"}
+{"query": "为什么手机用久了会变卡", "label": "通用知识"}
+{"query": "123乘以456等于多少", "label": "通用知识"}
+{"query": "一个班40人，男生占60%，女生有多少人", "label": "通用知识"}
+{"query": "圆的面积公式是什么，半径5怎么算", "label": "通用知识"}
+{"query": "零基础学数据分析，先学Excel还是Python", "label": "通用知识"}
+{"query": "Docker 好不好学，学之前要先懂什么", "label": "通用知识"}
+{"query": "操作系统里的进程和线程有啥区别", "label": "通用知识"}
+{"query": "监督学习和无监督学习怎么区分", "label": "通用知识"}
+{"query": "学机器学习数学基础要学到什么程度", "label": "通用知识"}
+{"query": "100块钱打八折再打九折是多少钱", "label": "通用知识"}
+{"query": "什么是闭包，用 JavaScript 说说", "label": "通用知识"}
+{"query": "HTTP 和 HTTPS 的区别是啥", "label": "通用知识"}
+{"query": "缓存穿透和缓存雪崩是什么意思", "label": "通用知识"}
+{"query": "C语言指针为什么这么难理解，有什么好办法", "label": "通用知识"}
+{"query": "15的阶乘是多少啊，想确认下计算器对不对", "label": "通用知识"}
+{"query": "前端学 React 之前必须先把 JavaScript 基础打牢吗？", "label": "通用知识"}
+{"query": "TCP 三次握手为什么不能是两次，通俗解释一下", "label": "通用知识"}
+{"query": "256 的 15% 是多少？", "label": "通用知识"}
+{"query": "后端开发工程师和运维工程师日常工作差别大吗", "label": "通用知识"}
+{"query": "现在学 Python 做数据分析还值得吗，行业趋势怎么样", "label": "通用知识"}
+{"query": "写代码时函数命名有什么通用规范可以参考", "label": "通用知识"}
+{"query": "Python 的装饰器概念我老是理解不了，有什么学习建议", "label": "通用知识"}
+{"query": "Java 的垃圾回收机制大概是怎么工作的", "label": "通用知识"}
+{"query": "前端页面加载慢一般从哪些方向排查优化", "label": "通用知识"}
+{"query": "学 Linux 命令有没有比较系统的学习路线推荐", "label": "通用知识"}
+{"query": "Python 里列表推导式和生成器表达式有什么区别，什么时候该用哪个？", "label": "通用知识"}
+{"query": "C 语言里数组作为函数参数传递时，sizeof 为什么拿不到整个数组大小？", "label": "通用知识"}
+{"query": "SQL 的 LEFT JOIN 和 INNER JOIN 结果行数差异是怎么产生的，能举个例子吗", "label": "通用知识"}
+{"query": "操作系统的进程和线程到底差在哪，调度开销有什么区别", "label": "通用知识"}
+{"query": "数据库索引是不是建得越多越好？B+树索引失效的常见情况有哪些", "label": "通用知识"}
+{"query": "AI 里过拟合和欠拟合通俗怎么区分，怎么判断模型属于哪种", "label": "通用知识"}
+{"query": "网络里 NAT 是干嘛的，为什么家里路由器能多台设备共用一个公网 IP", "label": "通用知识"}
+{"query": "帮我写一段 Python 代码，读取 CSV 文件并统计某列去重后的数量", "label": "通用知识"}
+{"query": "写个 SQL 查询，找出订单表里每个用户最近一次的订单记录", "label": "通用知识"}
+{"query": "前端用原生 JS 实现一个点击按钮后局部刷新列表的简单例子", "label": "通用知识"}
+{"query": "C 语言写个函数把整型数组逆序排列，原地操作那种", "label": "通用知识"}
+{"query": "Java 编译时报 cannot find symbol 错误，常见排查思路是什么", "label": "通用知识"}
+{"query": "SQL 语句里 GROUP BY 之后为什么 SELECT 的列必须出现在分组里，报错是怎么回事", "label": "通用知识"}
+{"query": "想系统入门数据库原理，除了看教材还有什么学习路径建议", "label": "通用知识"}
+{"query": "计算机组成原理和操作系统哪门课先学比较好，对找工作帮助大吗", "label": "通用知识"}
+{"query": "前端 CSS 里 position 的 sticky 和 fixed 有啥不一样，各自适用什么场景", "label": "通用知识"}
+{"query": "C 语言里指针和数组名到底什么关系，arr 和 &arr[0] 是完全等价的吗", "label": "通用知识"}
+{"query": "求 1 到 100 之间所有偶数的和，顺便说下怎么用公式算", "label": "通用知识"}
+{"query": "一个商品原价 480 元，打七五折再减 20 元，最后多少钱", "label": "通用知识"}
+{"query": "解方程 3x + 7 = 2x - 5，x 等于多少", "label": "通用知识"}
+{"query": "数据库索引为什么用 B+ 树而不是二叉树，主要考虑什么", "label": "通用知识"}
+{"query": "机器学习里交叉验证是干嘛的，K 折具体怎么操作", "label": "通用知识"}
+{"query": "后端开发和前端开发岗位的职责区别大吗，应届生选哪个方向好", "label": "通用知识"}
+{"query": "现在企业里微服务和单体架构怎么取舍，小团队有必要上微服务吗", "label": "通用知识"}
+{"query": "Python 列表推导式和普通 for 循环性能差多少，什么时候该用哪个", "label": "通用知识"}
+{"query": "写个 Linux shell 脚本，把某个目录下超过 30 天没修改的日志文件删掉", "label": "通用知识"}
+{"query": "前端用 fetch 请求接口返回 404，怎么在代码里判断并给用户提示", "label": "通用知识"}
+{"query": "想学C语言，零基础大概多久能入门，先看什么书比较好？", "label": "通用知识"}
+{"query": "Java 里的 HashMap 和 ConcurrentHashMap 到底差在哪，面试老问这个", "label": "通用知识"}
+{"query": "Linux 上怎么看某个进程占用了多少内存和 CPU，用哪个命令最方便", "label": "通用知识"}
+{"query": "做网络运维需要懂哪些协议，TCP 和 UDP 的区别帮我理一理", "label": "通用知识"}
+{"query": "Python 的 GIL 是什么东西，多线程是不是就等于没用", "label": "通用知识"}
+{"query": "学前端从 HTML CSS 开始还是直接上框架，有没有推荐的路线", "label": "通用知识"}
+{"query": "数据库事务的 ACID 分别指什么，隔离级别有哪几种", "label": "通用知识"}
+{"query": "AI 大模型里的温度参数 temperature 调高调低有什么影响", "label": "通用知识"}
+{"query": "测试和开发岗位日常干的活差别大吗，转测试难不难", "label": "通用知识"}
+{"query": "Linux 中软链接和硬链接的区别是什么，删除原文件会怎样", "label": "通用知识"}
+{"query": "想转行做数据分析，SQL 和 Python 哪个更该先学", "label": "通用知识"}
+{"query": "HTTP 状态码 301 和 302 的区别，重定向场景怎么选", "label": "通用知识"}
+{"query": "计算机组成原理里缓存命中率低会有什么后果，怎么优化", "label": "通用知识"}
+{"query": "想做算法工程师，数学基础要到什么程度，线性代数要很熟吗", "label": "通用知识"}
+{"query": "Java 里 String 和 StringBuilder 拼接字符串到底差多少，循环里用哪个更合适", "label": "通用知识"}
+{"query": "C 语言指针数组和数组指针怎么区分，写个例子讲讲", "label": "通用知识"}
+{"query": "操作系统里进程和线程的核心区别是什么，上下文切换开销哪个大", "label": "通用知识"}
+{"query": "机器学习里的过拟合怎么判断，有哪些常见的解决办法", "label": "通用知识"}
+{"query": "前端 React 的虚拟 DOM 到底解决什么问题，直接操作 DOM 不行吗", "label": "通用知识"}
+{"query": "128 的 15% 是多少，顺便算一下 128 乘以 15 再除以 100", "label": "通用知识"}
+{"query": "想学 Go 语言，有 Python 基础的话大概多久能上手写项目", "label": "通用知识"}
+{"query": "C 语言里 malloc 之后一定要 free 吗，不 free 会有什么后果", "label": "通用知识"}
+{"query": "网络里子网掩码 /24 是什么意思，怎么根据 IP 算网段", "label": "通用知识"}
+{"query": "Java 的 HashMap 扩容机制是怎样的，为什么容量是 2 的幂", "label": "通用知识"}
+{"query": "操作系统死锁的四个必要条件是什么，实际怎么避免", "label": "通用知识"}
+{"query": "Python 装饰器怎么理解，写个简单的日志装饰器示例", "label": "通用知识"}
+{"query": "晚上老是睡不着，睡前刷手机会影响睡眠吗", "label": "通用知识"}
+{"query": "请帮我算一下 7 的阶乘是多少，顺便再算 12 的阶乘除以 10 的阶乘", "label": "通用知识"}
+{"query": "运维工程师和开发工程师平时工作内容差在哪，转岗的话需要补哪些技能", "label": "通用知识"}
+{"query": "AI 大模型里的 token 是什么概念，一个中文字大概对应几个 token", "label": "通用知识"}
+{"query": "Java 里接口和抽象类有什么区别，面试常问这个怎么答", "label": "通用知识"}
+{"query": "C 语言指针和数组名到底是不是一回事，为什么 sizeof 结果不一样", "label": "通用知识"}
+{"query": "前端里 cookie、localStorage 和 sessionStorage 有什么区别", "label": "通用知识"}
+{"query": "想系统学 Linux，有没有推荐的路线和练手项目", "label": "通用知识"}
+{"query": "0.25 的平方根是多少，再算一下 2 的 10 次方", "label": "通用知识"}
+{"query": "现在学 AI 方向需要什么数学基础，线性代数和概率论要到什么程度", "label": "通用知识"}
+{"query": "Python 里生成器 yield 和 return 的区别，什么时候用 yield 比较合适", "label": "通用知识"}
+{"query": "网络编程里同步阻塞和异步非阻塞怎么理解，能打个通俗点的比方吗", "label": "通用知识"}
+{"query": "一个班 45 人，其中 60% 参加数学竞赛，参加数学竞赛的人里又有 1/3 拿了奖，拿奖的有多少人", "label": "通用知识"}
+{"query": "Java 的 HashMap 和 TreeMap 有什么区别，什么场景下用哪个比较好？", "label": "通用知识"}
+{"query": "帮我用 C 写个冒泡排序，数组长度不固定那种", "label": "通用知识"}
+{"query": "前端页面里怎么用 JS 防抖和节流，写个简单实现看看", "label": "通用知识"}
+{"query": "操作系统里进程和线程到底差在哪，开了多线程是不是一定比多进程快", "label": "通用知识"}
+{"query": "TCP 和 UDP 的区别有哪些，面试时候一般怎么答比较完整", "label": "通用知识"}
+{"query": "零基础想学编程，先学 Python 还是直接上 Java 好一点", "label": "通用知识"}
+{"query": "机器学习入门要先把 Python 学得多深，numpy 和 pandas 必须都学吗", "label": "通用知识"}
+{"query": "C++ 里指针引用和普通引用，到底啥时候该用哪个", "label": "通用知识"}
+{"query": "前端 Vue 和 React 哪个更好学，现在市场上哪个岗位多一点", "label": "通用知识"}
+{"query": "网络分层模型里应用层传输层网络层都各自负责什么，能简单说说吗", "label": "通用知识"}
+{"query": "Java 的垃圾回收机制大概是怎么工作的，G1 和 CMS 有什么区别", "label": "通用知识"}
+{"query": "学习数据结构与算法，推荐按什么顺序刷题，先掌握哪些内容", "label": "通用知识"}
+{"query": "写一段 Linux shell 脚本，统计某个目录下所有 .log 文件的总行数", "label": "通用知识"}
+{"query": "12345 乘以 678 等于多少？顺便说下竖式怎么算", "label": "通用知识"}
+{"query": "想学 Linux 运维，入门阶段应该先掌握哪些命令和概念？", "label": "通用知识"}
+{"query": "Java 后端开发岗位和前端开发岗位日常工作差别大吗，技术栈各是什么", "label": "通用知识"}
+{"query": "前端学完 HTML CSS 之后，JavaScript 要掌握到什么程度才能开始学框架", "label": "通用知识"}
+{"query": "操作系统里的虚拟内存是什么意思，页表是干嘛用的", "label": "通用知识"}
+{"query": "AI 大模型应用开发现在一般需要哪些基础，只会 Python 够不够", "label": "通用知识"}
+{"query": "一个数的 15% 是 45，这个数是多少", "label": "通用知识"}
+{"query": "SQL 中 group by 和 having 的配合使用规则是什么，where 能替代 having 吗", "label": "通用知识"}
+{"query": "网络编程里阻塞 IO 和非阻塞 IO 的区别，select 和 epoll 又是什么关系", "label": "通用知识"}
+{"query": "Java 里 HashMap 的底层实现原理是什么，扩容机制怎么理解", "label": "通用知识"}
+{"query": "C 语言里 malloc 分配的内存不 free 会怎么样，内存泄漏怎么排查", "label": "通用知识"}
+{"query": "SQL 想查每个部门工资最高的员工，除了窗口函数还有别的写法吗", "label": "通用知识"}
+{"query": "C 语言指针和数组名到底有什么区别，传参的时候为什么会退化？", "label": "通用知识"}
+{"query": "前端用原生 JS 实现一个简单的防抖函数，能写个例子吗", "label": "通用知识"}
+{"query": "数据库索引为什么能加快查询，B+ 树索引的结构大概是什么样", "label": "通用知识"}
+{"query": "用 Java 写一个单例模式，线程安全的那种，懒加载怎么写", "label": "通用知识"}
+{"query": "前端 CSS 里 flex 和 grid 布局什么时候用哪个，能简单对比下吗", "label": "通用知识"}
+{"query": "C 语言结构体内存对齐是怎么回事，为什么 sizeof 出来的大小比字段加起来大", "label": "通用知识"}
+{"query": "数据库事务的隔离级别有哪几种，幻读和不可重复读有什么区别", "label": "通用知识"}
+{"query": "计算机网络里 DNS 解析的完整过程是怎样的，递归查询和迭代查询怎么区分", "label": "通用知识"}
+{"query": "Java 的 HashMap 在 JDK8 之后为什么改成红黑树了，扩容机制是怎么算的", "label": "通用知识"}
+{"query": "Linux 下怎么用命令查某个端口被哪个进程占用了，netstat 和 ss 哪个更好", "label": "通用知识"}
+{"query": "用 SQL 写一个查询，找出连续登录 3 天以上的用户，没有窗口函数怎么写", "label": "通用知识"}
+{"query": "机器学习里过拟合和欠拟合怎么判断，正则化和早停原理分别是什么", "label": "通用知识"}
+{"query": "前端想用 Promise 封装一个带超时取消的请求函数，大致怎么写", "label": "通用知识"}
+{"query": "C 语言位运算里怎么判断一个数是不是 2 的幂，有没有更简洁的写法", "label": "通用知识"}
+{"query": "Python 的 GIL 是什么，多线程和多进程在 CPU 密集任务里怎么选", "label": "通用知识"}
+{"query": "Java 里 synchronized 和 ReentrantLock 有什么区别，什么时候该用后者", "label": "通用知识"}
+{"query": "Linux 的 inode 是什么，文件删除后磁盘空间没释放可能是什么原因", "label": "通用知识"}
+{"query": "数据库里联合索引 (a, b, c) 查询条件只带 b 和 c 还能走索引吗，最左前缀到底怎么理解", "label": "通用知识"}
+{"query": "深度学习中 BatchNorm 和 LayerNorm 的区别是什么，各自适合什么场景", "label": "通用知识"}
+{"query": "前端事件循环里宏任务和微任务的执行顺序能举个例子说明吗", "label": "通用知识"}
+{"query": "用 C 写一个简单的链表反转函数，迭代写法就行", "label": "通用知识"}
+{"query": "HTTP 和 HTTPS 的区别除了加密还有哪些，TLS 握手大概几步", "label": "通用知识"}
+{"query": "操作系统虚拟内存的页表机制是怎么把逻辑地址转成物理地址的", "label": "通用知识"}
+{"query": "后端开发工程师和算法工程师的日常工作差别大吗，转方向需要补哪些基础", "label": "通用知识"}
+{"query": "Java 的反射机制能做什么，为什么说它会影响性能，能写段小例子吗", "label": "通用知识"}
+{"query": "Python 装饰器到底怎么理解，为什么函数外面套个 @ 就能改行为，能写个带参数的装饰器例子吗", "label": "通用知识"}
+{"query": "SQL 里 GROUP BY 和 HAVING 的执行顺序是怎样的，为什么 WHERE 里不能直接用聚合函数", "label": "通用知识"}
+{"query": "零基础学前端应该先学 HTML/CSS 还是直接上 JavaScript，大概要多久能做出一个小项目", "label": "通用知识"}
+{"query": "Linux 里 chmod 755 和 chmod u+x 有什么区别，权限数字 4 2 1 是怎么对应 rwx 的", "label": "通用知识"}
+{"query": "进程和线程的区别能讲通俗点吗，多线程程序里共享变量为什么要加锁", "label": "通用知识"}
+{"query": "MySQL 的 InnoDB 和 MyISAM 存储引擎主要差在哪，现在新项目是不是都选 InnoDB", "label": "通用知识"}
+{"query": "想入门机器学习，数学基础需要补到哪一步，线性代数和概率论要学多深才够", "label": "通用知识"}
+{"query": "Python 里 list 的 append 和 extend 区别，还有浅拷贝深拷贝到底怎么区分", "label": "通用知识"}
+{"query": "Java 的 HashMap 在 JDK8 里为什么把链表转红黑树的阈值设成 8，负载因子 0.75 是怎么来的", "label": "通用知识"}
+{"query": "前端用 fetch 请求接口返回 403 是什么原因，跨域问题里 CORS 预检请求怎么处理", "label": "通用知识"}
+{"query": "SQL 查重复数据用哪种写法效率高，COUNT 和 EXISTS 在去重场景下差别大吗", "label": "通用知识"}
+{"query": "Linux 下 grep 和 find 组合查日志里某个关键字，怎么把前后几行一起输出", "label": "通用知识"}
+{"query": "计算 1 到 100 的和，顺便帮我算一下 12 的阶乘是多少", "label": "通用知识"}
+{"query": "一个商品原价 280 打完 8 折再满 200 减 30，最后实付多少，百分比怎么算", "label": "通用知识"}
+{"query": "解方程 3x + 7 = 22，顺便算一下 (15 - 3) × 4 ÷ 6 等于几", "label": "通用知识"}
+{"query": "操作系统里死锁的四个必要条件是什么，银行家算法大概怎么判断安全状态", "label": "通用知识"}
+{"query": "网络分层里 ARP 协议属于哪一层，它怎么根据 IP 找到 MAC 地址的", "label": "通用知识"}
+{"query": "写代码时总感觉学完就忘，有没有比较好的刷题和复习节奏建议", "label": "通用知识"}
+{"query": "后端开发里 Java 和 Go 的并发模型有什么区别，面试经常问 GMP 调度，能简单讲讲吗", "label": "通用知识"}
+{"query": "用 Python 写一个函数，输入一个字符串，统计每个单词出现的次数，按次数降序输出", "label": "通用知识"}
+{"query": "MySQL 的索引下推是什么意思，EXPLAIN 里看到 Using index condition 说明啥", "label": "通用知识"}
+{"query": "TCP 三次握手如果第三次的 ACK 丢了，连接会怎么处理，服务端会一直等吗", "label": "通用知识"}
+{"query": "机器学习里过拟合和欠拟合怎么判断，正则化和 dropout 分别是怎么起作用的", "label": "通用知识"}
+{"query": "前端写一个输入框，用户停止输入 500ms 后才触发搜索，用 JS 实现防抖", "label": "通用知识"}
+{"query": "Java 里 volatile 和 synchronized 的区别，volatile 能保证原子性吗", "label": "通用知识"}
+{"query": "C 语言写一个快速排序，顺便说说时间复杂度最坏情况为什么是 O(n²)", "label": "通用知识"}
+{"query": "SQL 里 LEFT JOIN 和 INNER JOIN 结果集有什么差别，关联条件写在 WHERE 和 ON 里效果一样吗", "label": "通用知识"}
+{"query": "前端 CSS 里 position 的 relative 和 absolute 定位，父元素没设定位时子元素是相对谁偏移的", "label": "通用知识"}
+{"query": "网络里 NAT 和代理服务器有什么区别，家里路由器做 NAT 的时候数据包地址怎么变", "label": "通用知识"}
+{"query": "想转行做测试开发，需要掌握哪些技能，自动化测试和性能测试一般怎么入门", "label": "通用知识"}
+{"query": "Linux 下用 tar 打包压缩整个目录并排除某个子文件夹，命令怎么写", "label": "通用知识"}
+{"query": "操作系统的虚拟内存和物理内存映射是怎么工作的，页表切换时 TLB 起什么作用", "label": "通用知识"}
+{"query": "Python 里报错 TypeError: 'NoneType' object is not subscriptable 一般是什么原因，怎么排查？", "label": "通用知识"}
+{"query": "前端用 Vue 3 写一个简单的待办列表，支持添加和删除，代码怎么写比较简洁？", "label": "通用知识"}
+{"query": "AI 里 Transformer 的自注意力机制，Q、K、V 到底在算什么，能不能用大白话解释一下？", "label": "通用知识"}
+{"query": "Python 写一个脚本，递归遍历目录找出所有大于 100MB 的文件并按大小排序输出", "label": "通用知识"}
+{"query": "Java 里 String、StringBuilder、StringBuffer 的区别，为什么字符串拼接推荐用 StringBuilder？", "label": "通用知识"}
+{"query": "前端 JS 里 Promise.all 和 Promise.race 的区别，如果其中一个请求失败了会发生什么？", "label": "通用知识"}
+{"query": "MySQL InnoDB 的聚集索引和二级索引有什么区别，回表是什么意思？", "label": "通用知识"}
+{"query": "后端开发工程师和前端开发工程师的岗位职责区别大吗，想转全栈需要补哪些知识？", "label": "通用知识"}
+{"query": "Python 里用 pandas 读取 CSV 时中文乱码，encoding 参数一般怎么设置？", "label": "通用知识"}
+{"query": "数据结构里哈希表冲突用链地址法解决，负载因子超过阈值时扩容是怎么做的？", "label": "通用知识"}
+{"query": "C 语言里用 printf 输出 % 符号为什么要在前面再加一个 %，直接写会出什么问题？", "label": "通用知识"}
+{"query": "Linux 上想查哪个进程占用了 8080 端口，用 ss 还是 lsof，命令具体怎么写？", "label": "通用知识"}
+{"query": "操作系统里页表是干嘛的，为什么虚拟地址要转成物理地址，TLB 起什么作用？", "label": "通用知识"}
+{"query": "帮我算一下 2 的 10 次方减去 3 的 5 次方等于多少，顺便说说阶乘 6! 是多少", "label": "通用知识"}
+{"query": "Java 里 @Override 注解加不加有什么区别，不加会不会编译报错？", "label": "通用知识"}
+{"query": "前端 CSS 里 position 的 static、relative、absolute、fixed、sticky 五个值分别是什么定位效果？", "label": "通用知识"}
+{"query": "机器学习里过拟合和欠拟合怎么直观区分，正则化和增加数据对哪个更有效？", "label": "通用知识"}
+{"query": "SQL 里 INNER JOIN 和 LEFT JOIN 结果集差在哪，右表没匹配上的时候 NULL 是怎么出来的？", "label": "通用知识"}
+{"query": "网络里子网掩码 255.255.255.0 对应的 CIDR 是多少，/24 能容纳多少个可用主机地址？", "label": "通用知识"}
+{"query": "Java 里 == 和 equals 比较字符串时到底不一样在哪，为什么 intern 会影响结果？", "label": "通用知识"}
+{"query": "想系统学算法，按什么顺序刷题比较合理，先数据结构还是先动态规划？", "label": "通用知识"}
+{"query": "长期对着电脑写代码脖子肩膀疼，有什么简单的缓解方法？", "label": "通用知识"}
+{"query": "C 语言里 malloc 分配完内存为什么有时候要判断返回值是否为 NULL，不判断会怎样？", "label": "通用知识"}
+{"query": "Linux 里 chmod 755 和 chmod 644 分别代表什么权限，数字怎么换算成 rwx？", "label": "通用知识"}
+{"query": "前端里 WebSocket 和 HTTP 轮询有什么区别，实时聊天场景一般选哪个？", "label": "通用知识"}
+{"query": "Java 里 HashMap 的扩容机制是怎样的，负载因子 0.75 为什么这么设计？", "label": "通用知识"}
+{"query": "Python 的 GIL 是什么，为什么多线程跑 CPU 密集型任务反而没提速？", "label": "通用知识"}
+{"query": "网络里 DNS 解析的完整过程是怎样的，本地缓存和 hosts 文件谁先查？", "label": "通用知识"}
+{"query": "想转行做后端开发，Java 和 Go 哪个更适合零基础入门，学习路线大概怎么排？", "label": "通用知识"}
+{"query": "前端 React 里 useState 和 useRef 存的变量有什么区别，为什么改 useRef 不会触发重新渲染？", "label": "通用知识"}
+{"query": "机器学习里损失函数和评估指标是不是一回事，分类任务为什么常用交叉熵？", "label": "通用知识"}
+{"query": "Linux 里 top 命令看到的 load average 三个数字分别代表什么时间段的负载？", "label": "通用知识"}
+{"query": "12 的阶乘除以 10 的阶乘等于多少，能不能用简便方法算？", "label": "通用知识"}
+{"query": "Python 里用 pandas 读 CSV 报 UnicodeDecodeError，utf-8 和 gbk 都试了还是不行，怎么排查编码问题？", "label": "通用知识"}
+{"query": "Java 里 String s = new String(\"abc\") 创建了几个对象？和直接赋值有什么区别，能讲得细一点吗？", "label": "通用知识"}
+{"query": "C 语言里 int *p = malloc(sizeof(int) * 10); 之后不 free 会怎样？内存泄漏到底是怎么被检测出来的", "label": "通用知识"}
+{"query": "前端 CSS 里 margin 塌陷是什么情况，父子元素垂直方向外边距为什么会合并？", "label": "通用知识"}
+{"query": "Linux 下用 ps aux 看到进程状态是 D 是什么意思，和 Z 状态有啥区别？", "label": "通用知识"}
+{"query": "TCP 三次握手为什么不能两次？服务端收到 SYN 后如果客户端不回 ACK 会一直挂着吗", "label": "通用知识"}
+{"query": "深度学习里 batch size 设太小会导致训练不稳定吗，梯度下降和随机梯度下降到底怎么选？", "label": "通用知识"}
+{"query": "Python 装饰器里 functools.wraps 不加会有什么后果？写一个带参数的装饰器应该怎么写？", "label": "通用知识"}
+{"query": "C++ 里 vector 的 push_back 和 emplace_back 到底差在哪，是不是后者一定更快？", "label": "通用知识"}
+{"query": "前端打包工具 Vite 和 Webpack 的开发服务器启动速度差这么多，原理上区别在哪里？", "label": "通用知识"}
+{"query": "数据库事务隔离级别 Read Committed 和 Repeatable Read 分别能防止哪些问题，幻读到底怎么理解？", "label": "通用知识"}
+{"query": "想学 Linux 运维，是先学 shell 脚本还是先搞懂网络和文件系统，有没有比较靠谱的学习顺序？", "label": "通用知识"}
+{"query": "后端开发和前端开发平时工作内容差在哪，写代码之外还要负责哪些事？", "label": "通用知识"}
+{"query": "零基础学 Python 需要多久能做出一个小项目，学完基本语法之后应该接着练什么？", "label": "通用知识"}
+{"query": "AI 大模型里的 token 是怎么切分的，为什么中文和英文同样一句话消耗的 token 数量不一样？", "label": "通用知识"}
+{"query": "Java 里 String 是不可变的，那每次用 + 拼字符串是不是都很耗性能？循环里拼接有没有更好的写法", "label": "通用知识"}
+{"query": "C 语言数组越界访问有时候程序不报错直接跑过去了，这是什么原因？怎么尽量避免这种 bug", "label": "通用知识"}
+{"query": "Linux 上进程的僵死状态（Z 状态）是什么意思，父进程不回收子进程会有什么后果", "label": "通用知识"}
+{"query": "JS 里闭包到底怎么理解？为什么循环里用 var 注册事件回调最后都打印同一个值", "label": "通用知识"}
+{"query": "子网掩码 255.255.255.192 对应的网络里可以划分多少个子网、每个子网多少台主机", "label": "通用知识"}
+{"query": "写了个递归求斐波那契的 Python 函数，n 到 35 就很慢了，怎么优化？", "label": "通用知识"}
+{"query": "数据库索引为什么用 B+ 树而不用红黑树或者哈希表？", "label": "通用知识"}
+{"query": "计算 (2^10 - 1) × 37 等于多少，顺便帮我算下 15 的阶乘是多少", "label": "通用知识"}
+{"query": "解方程 3x + 7 = 2x + 15 的 x 是多少？还有 2(x-3) = 10 呢", "label": "通用知识"}
+{"query": "前端 CSS 里 position 的 absolute 和 fixed 到底有什么区别，父元素定位会影响谁", "label": "通用知识"}
+{"query": "Python 里深拷贝和浅拷贝区别在哪，copy.deepcopy 遇到循环引用会不会死循环", "label": "通用知识"}
+{"query": "路由器里 NAT 转换的原理是什么，内网主机访问外网时源 IP 是怎么变的", "label": "通用知识"}
+{"query": "熬夜之后第二天补觉真的能把睡眠债还上吗？长期作息不规律对身体影响大吗", "label": "通用知识"}
+{"query": "刚开始学 Linux 命令行，应该先掌握哪些常用命令，有没有推荐的学习顺序？", "label": "通用知识"}
+{"query": "想转行做前端，HTML、CSS、JavaScript 之外还应该学哪些东西，大概要多久能找工作？", "label": "通用知识"}
+{"query": "一个商品原价 480 元，打八折后再减 30 元，最终价格是多少？折扣率相当于多少", "label": "通用知识"}
+{"query": "数据库事务的 ACID 分别指什么，隔离级别里幻读是怎么产生的", "label": "通用知识"}
+{"query": "C++ 里虚函数表是怎么实现多态的，构造函数里调用虚函数会有什么问题", "label": "通用知识"}
+{"query": "零基础学编程，Python 和 Java 哪个更适合作为第一门语言，各自就业方向有啥不同？", "label": "通用知识"}
+{"query": "计算 1 到 100 的和，用高斯求和公式怎么推导，结果是多少", "label": "通用知识"}
+{"query": "Linux 里 fork 之后子进程的页表是怎么处理的，写时复制具体发生在什么时候", "label": "通用知识"}
+{"query": "神经网络里的反向传播算法是怎么推导的，梯度消失问题一般怎么解决？", "label": "通用知识"}
+{"query": "早上起来空腹喝一杯淡盐水真的能排毒吗？每天应该喝多少水比较合适", "label": "通用知识"}
+{"query": "Java 中 == 和 equals 的区别是什么，为什么重写 equals 一定要重写 hashCode？", "label": "通用知识"}
+{"query": "前端开发 CSS 中 margin 和 padding 的百分比是相对于什么计算的，垂直方向也是按宽度算吗？", "label": "通用知识"}
+{"query": "SQL 查询里 LEFT JOIN 和 INNER JOIN 的区别，什么情况下会用到 WHERE 过滤右表导致变成内连接？", "label": "通用知识"}
+{"query": "Linux 用 top 看到 load average 很高，但 CPU 使用率不高，可能是什么原因，怎么进一步排查？", "label": "通用知识"}
+{"query": "操作系统的进程调度算法里时间片轮转和优先级调度各有什么优缺点，实际系统中怎么选？", "label": "通用知识"}
+{"query": "MySQL 中索引为什么用 B+ 树而不是 B 树，叶子节点放全部数据有什么好处？", "label": "通用知识"}
+{"query": "想学人工智能方向，数学基础需要补到什么程度，线性代数和概率论先学哪个？", "label": "通用知识"}
+{"query": "计算 (3/4 + 5/6) ÷ (7/12 - 1/4) 的结果，要分数形式，顺便说说运算顺序", "label": "通用知识"}
+{"query": "解方程 2x + 5 = 3(x - 1) + 8，x 等于多少？", "label": "通用知识"}
+{"query": "一个班 45 人，男生比女生多 7 人，男生女生各多少人，男生占全班百分之几？", "label": "通用知识"}
+{"query": "学 Python 爬虫需要先掌握哪些前置知识，requests 和 Scrapy 应该先学哪个？", "label": "通用知识"}
+{"query": "Java 后端开发学习路线怎么规划，Spring Boot 之前需要把哪些基础打牢？", "label": "通用知识"}
+{"query": "JavaScript 里 var、let、const 的作用域和提升有什么区别，闭包里用哪个更合适？", "label": "通用知识"}
+{"query": "计算机组成原理里 Cache 的写回和写直达策略有什么区别，各自适合什么场景？", "label": "通用知识"}
+{"query": "C 语言里的指针和数组到底有啥区别，int *p 和 int p[] 能互相赋值吗", "label": "通用知识"}
+{"query": "Linux 常用命令里 find 和 grep 配合使用有什么技巧，比如找包含某关键字的文件", "label": "通用知识"}
+{"query": "数据库的范式是什么概念？第三范式是不是越高越好，实际建表要遵守吗", "label": "通用知识"}
+{"query": "Python 的 list 和 tuple 有什么区别，什么时候用 tuple 更合适", "label": "通用知识"}
+{"query": "Java 里重载和重写的区别，面试的时候一般怎么回答比较到位", "label": "通用知识"}
+{"query": "想入门人工智能，Python 基础要学到什么程度？pandas 和 numpy 需要先熟练吗", "label": "通用知识"}
+{"query": "前端和后端的分工边界在哪里？前端工程师需要懂多少数据库知识", "label": "通用知识"}
+{"query": "C 语言和 C++ 的主要区别有哪些，只学 C 的话能找到什么方向的工作", "label": "通用知识"}
+{"query": "SQL 里的索引失效一般是什么原因导致的，explain 怎么看有没有走索引", "label": "通用知识"}
+{"query": "网络里的子网掩码和 CIDR 怎么算，比如 192.168.1.0/24 代表什么", "label": "通用知识"}
+{"query": "Python 的装饰器原理是什么，为什么用 @ 符号就能包装函数", "label": "通用知识"}
+{"query": "AI 大模型训练为什么需要 GPU，显卡的显存和算力分别影响什么", "label": "通用知识"}
+{"query": "刚入行做测试想往开发转，需要补哪些计算机基础，数据结构要学到什么深度", "label": "通用知识"}
+{"query": "Linux 里 chmod 755 和 644 的区别是什么，那个数字是怎么算出来的", "label": "通用知识"}
+{"query": "Java 的 HashMap 为什么线程不安全，多线程下会出什么问题", "label": "通用知识"}
+{"query": "C 语言指针和数组名是一回事吗，a[i] 和*(a+i) 为什么等价", "label": "通用知识"}
+{"query": "数据库三范式和反范式设计，实际项目里到底该怎么取舍", "label": "通用知识"}
+{"query": "Python 的 with 语句是怎么保证文件关闭的，背后原理能讲一下吗", "label": "通用知识"}
+{"query": "想学 Linux 运维，从零开始应该按什么顺序学，需要先背命令吗", "label": "通用知识"}
+{"query": "Java 里 final、finally、finalize 这三个关键字老是搞混，各自作用是什么", "label": "通用知识"}
+{"query": "AI 里的过拟合和欠拟合怎么判断，训练集准确率高验证集低怎么办", "label": "通用知识"}
+{"query": "C 语言编译报错 undefined reference to 是什么问题，链接阶段怎么回事", "label": "通用知识"}
+{"query": "操作系统虚拟内存和物理内存的关系，页面置换算法有哪些", "label": "通用知识"}
+{"query": "Python 学完基础语法之后，是做爬虫还是做数据分析更有出路", "label": "通用知识"}
+{"query": "SQL 慢查询怎么排查，除了加索引还有哪些优化思路", "label": "通用知识"}
+{"query": "前端用 CSS 实现一个水平垂直都居中的盒子，有哪几种常见写法", "label": "通用知识"}
+{"query": "AI 里的注意力机制大概是怎么工作的，用通俗的话解释一下", "label": "通用知识"}
+{"query": "用 Java 写一个方法，统计一个整数数组里所有元素的平均值", "label": "通用知识"}
+{"query": "用 SQL 查询一张学生表里每个班级人数最多的前三名，怎么写", "label": "通用知识"}
+{"query": "想系统学网络协议，先从哪本书或者哪个方向入手比较合适", "label": "通用知识"}
+{"query": "C 语言里结构体对齐是怎么算的，sizeof 结果为什么比成员加起来大", "label": "通用知识"}
+{"query": "前端项目里 npm 和 yarn 这两个包管理工具主要区别在哪", "label": "通用知识"}
+{"query": "用 C 写个函数判断一个字符串是不是回文，不能额外开数组", "label": "通用知识"}
+{"query": "Linux 下怎么找出占用磁盘空间最大的前 10 个目录？", "label": "通用知识"}
+{"query": "帮我看下这段 SQL 为什么查不出来数据：select * from user where name = null", "label": "通用知识"}
+{"query": "前端用 JavaScript 写一个防抖函数，要带立即执行的选项", "label": "通用知识"}
+{"query": "网络里 TCP 三次握手如果第三次丢了会怎么样？", "label": "通用知识"}
+{"query": "Python 里装饰器带参数怎么实现？给个简单例子", "label": "通用知识"}
+{"query": "Linux 的 crontab 表达式里 */5 和 5 分别代表什么意思？", "label": "通用知识"}
+{"query": "MySQL 的 B+ 树索引为什么比 B 树更适合做数据库索引", "label": "通用知识"}
+{"query": "用 Python 写个脚本，把一个目录下所有 .txt 文件合并成一个文件", "label": "通用知识"}
+{"query": "Java 多线程里 volatile 和 synchronized 的适用场景分别是什么", "label": "通用知识"}
+{"query": "Java 里 String、StringBuilder 和 StringBuffer 线程安全上有什么不一样", "label": "通用知识"}
+{"query": "前端页面里 localStorage 和 sessionStorage 的数据什么时候会被清掉？", "label": "通用知识"}
+{"query": "这段 JS 代码报 Uncaught TypeError: Cannot read property 'map' of undefined，一般是哪里的问题", "label": "通用知识"}
+{"query": "数据库里内连接、左连接、右连接结果集分别怎么理解", "label": "通用知识"}
+{"query": "想做后端开发，Python 和 Java 的学习路线该怎么选", "label": "通用知识"}
+{"query": "网络里子网掩码 255.255.255.192 能划分出多少台可用主机", "label": "通用知识"}
+{"query": "SQL 里 group by 之后还能用 where 过滤吗，为啥报错", "label": "通用知识"}
+{"query": "AI 里神经网络训练时学习率设太大或太小分别会怎么样", "label": "通用知识"}
+{"query": "前端 React 里 useEffect 的依赖数组传空和不传有什么区别", "label": "通用知识"}
+{"query": "Python 里 if __name__ == '__main__' 这句话到底是干嘛的", "label": "通用知识"}
+{"query": "帮我写个 Python 函数，输入一个列表，返出去重后按原顺序排列的结果", "label": "通用知识"}
+{"query": "3的阶乘加5的阶乘等于多少，顺便算下 20% 的 350 是多少", "label": "通用知识"}
+{"query": "Java 里 HashMap 和 Hashtable 除了线程安全还有啥差别", "label": "通用知识"}
+{"query": "前端用 CSS 实现一个 div 水平垂直居中有哪几种写法，flex 那种就行", "label": "通用知识"}
+{"query": "用 Python 写个脚本，读取 CSV 文件并按某一列降序排序输出", "label": "通用知识"}
+{"query": "C 语言实现冒泡排序，数组长度怎么传进去比较规范", "label": "通用知识"}
+{"query": "24 乘以 15 再除以 8 等于多少，保留两位小数", "label": "通用知识"}
+{"query": "前端 fetch 请求跨域报 CORS 错误，后端要加什么响应头", "label": "通用知识"}
+{"query": "想转行学编程，零基础先学 Python 还是先补计算机基础", "label": "通用知识"}
+{"query": "操作系统里的虚拟内存到底是怎么把磁盘当内存用的？", "label": "通用知识"}
+{"query": "Python 报错 KeyError 一般是什么原因导致的，怎么排查", "label": "通用知识"}
+{"query": "前端事件冒泡和捕获的执行顺序是怎样的，addEventListener 第三个参数怎么用", "label": "通用知识"}
+{"query": "JavaScript 里 let 和 var 在循环里闭包表现不一样，能解释下吗", "label": "通用知识"}
+{"query": "写 SQL 时 group by 之后想筛选分组，where 和 having 应该用哪个", "label": "通用知识"}
+{"query": "深度学习里的反向传播算法，梯度是怎么一层层传回去的", "label": "通用知识"}
+{"query": "Java 里 final 修饰的局部变量在 lambda 中能改吗？", "label": "通用知识"}
+{"query": "Python 用 requests 爬网页返回 403，加 User-Agent 有用吗？", "label": "通用知识"}
+{"query": "C 语言里 char 数组和 char 指针赋字符串有什么区别，哪个能修改", "label": "通用知识"}
+{"query": "前端 CSS 里 flex 布局的 justify-content 和 align-items 分别管哪个方向", "label": "通用知识"}
+{"query": "帮我写个 Python 脚本，批量把文件夹里的 jpg 图片重命名成 001.jpg 这种格式", "label": "通用知识"}
+{"query": "用 SQL 查出一张表里某字段重复的所有记录，怎么写", "label": "通用知识"}
+{"query": "前端想用 fetch 上传 FormData 文件，要设置 Content-Type 吗", "label": "通用知识"}
+{"query": "后端学完 Java 基础之后该按什么顺序学框架，给个路线建议", "label": "通用知识"}
+{"query": "Python 里用列表推导式的时候报错说 NameError，是我变量作用域搞错了吗", "label": "通用知识"}
+{"query": "Linux 上跑程序提示 Permission denied，chmod 给 777 能解决吗？", "label": "通用知识"}
+{"query": "帮我用 C 写一个函数，判断一个整数是不是回文数，不用转字符串", "label": "通用知识"}
+{"query": "前端用 Vue 写一个计数器组件，点击按钮数字加一，给个最简例子", "label": "通用知识"}
+{"query": "网络里 NAT 是干嘛的，家里的路由器是不是就干这个", "label": "通用知识"}
+{"query": "帮写个 Java 方法，把 List<String> 按长度排序，长度相同按字母序", "label": "通用知识"}
+{"query": "操作系统页面置换算法 LRU 和 FIFO 哪个性能好，缺页率高怎么分析", "label": "通用知识"}
+{"query": "学 Python 想往数据分析方向走，除了 pandas 还要补哪些东西", "label": "通用知识"}
+{"query": "开发岗和测试岗的技术要求差别大吗，后端转测开值不值", "label": "通用知识"}
+{"query": "Pandas merge 之后多出好多行，是不是一对多关联导致的？怎么去重", "label": "通用知识"}
+{"query": "前端 async await 和 Promise.then 混着写，报错 Uncaught in promise 是什么原因", "label": "通用知识"}
+{"query": "Linux 用 ps 看进程，STAT 那列 S、R、Z 分别代表什么状态", "label": "通用知识"}
+{"query": "训练神经网络时 loss 一直不下降，学习率是不是设太大了，怎么调", "label": "通用知识"}
+{"query": "1000 的 15% 是多少，另外 800 涨到 1000 涨幅是百分之几", "label": "通用知识"}
+{"query": "10 的阶乘是多少，能不能顺便说下阶乘在编程里一般怎么实现", "label": "通用知识"}
+{"query": "帮我算下 (24 × 36) ÷ 8 + 15 等于多少", "label": "通用知识"}
+{"query": "Python 的装饰器到底怎么理解，@符号后面的函数什么时候执行", "label": "通用知识"}
+{"query": "Java 里 static 代码块和构造方法的执行顺序是怎样的，子类父类谁先", "label": "通用知识"}
+{"query": "想转行做运维，Linux 和网络基础要学到什么程度才够找工作，给个学习顺序", "label": "通用知识"}
+{"query": "最近老是熬夜到两点，第二天下午就头疼，怎么调整作息比较靠谱", "label": "通用知识"}
+{"query": "前端用 CSS 做水平垂直居中，有哪些写法比较稳", "label": "通用知识"}
+{"query": "想学数据库原理，先看哪本书比较合适，要不要先补操作系统", "label": "通用知识"}
+{"query": "用 SQL 写个查询，找出员工表里工资高于本部门平均工资的人", "label": "通用知识"}
+{"query": "前端 fetch 请求怎么加上超时控制，AbortController 怎么用", "label": "通用知识"}
+{"query": "AI 大模型微调和 RAG 有什么区别，一般什么场景选哪个", "label": "通用知识"}
+{"query": "想入门人工智能，数学基础要补到什么程度，线性代数必须全学吗", "label": "通用知识"}
+{"query": "计算机网络里子网掩码 /24 是什么意思，怎么算可用主机数", "label": "通用知识"}
+{"query": "数据结构学到什么程度可以开始刷算法题，推荐先刷哪类", "label": "通用知识"}
+{"query": "Python 里用 requests 抓网页，怎么判断网页编码并避免乱码？", "label": "通用知识"}
+{"query": "Python 写个函数，判断一个字符串是不是合法的 IP 地址，不用第三方库", "label": "通用知识"}
+{"query": "Java 里线程池的核心参数怎么配，拒绝策略一般选哪个？", "label": "通用知识"}
+{"query": "前端 Vue 里 v-if 和 v-show 性能上有什么区别，什么时候用哪个？", "label": "通用知识"}
+{"query": "C 语言写一个简单的链表插入和删除，指针操作要注意什么？", "label": "通用知识"}
+{"query": "HTTP 状态码 301 和 302 对浏览器缓存和 SEO 有什么影响？", "label": "通用知识"}
+{"query": "想自学编程从零开始，先学 Python 还是先学 C 语言更合适？", "label": "通用知识"}
+{"query": "Linux 上 ps 和 top 查进程有啥区别，哪个更适合排查 CPU 飙高？", "label": "通用知识"}
+{"query": "操作系统里的虚拟内存和物理内存是什么关系，缺页中断怎么理解", "label": "通用知识"}
+{"query": "Python 的装饰器一般用在哪些场景，写一个最简单的例子看看", "label": "通用知识"}
+{"query": "想学运维，Linux 命令和网络基础要先学哪个，有没有推荐的顺序", "label": "通用知识"}
+{"query": "想转行学数据库，MySQL 和 PostgreSQL 先学哪个比较好", "label": "通用知识"}
+{"query": "前端页面加载慢，通常从哪些方面排查，浏览器开发者工具怎么看", "label": "通用知识"}
+{"query": "每天坐电脑前学习脖子很酸，有什么简单的放松办法", "label": "通用知识"}
+{"query": "Java 里 equals 和 == 有啥区别？为什么 String 比较经常出坑", "label": "通用知识"}
+{"query": "C 语言这段代码编译报 warning: implicit declaration of function，是什么原因？", "label": "通用知识"}
+{"query": "写一段 Python 代码，用 requests 抓取网页并保存成 txt，要加异常处理", "label": "通用知识"}
+{"query": "想自己动手搭个博客练手，用 Python 的话 Flask 和 Django 哪个更适合新手学习", "label": "通用知识"}
+{"query": "（123+456）× 789 除以 3 等于多少？", "label": "通用知识"}
+{"query": "前端用原生 JS 写一个防抖函数，并说明它和节流的区别", "label": "通用知识"}
+{"query": "算法工程师和数据分析师的工作内容差别大吗？", "label": "通用知识"}
+{"query": "10 的阶乘是多少，另外 0.35 换成百分数怎么写？", "label": "通用知识"}
+{"query": "大模型里的微调和提示词工程有什么区别，初学者该先学哪个？", "label": "通用知识"}
+{"query": "写一段 Python 代码，统计一个列表里每个元素出现的次数", "label": "通用知识"}
+{"query": "Java 的 Stream 里 map 和 flatMap 用法有啥不一样，给个例子", "label": "通用知识"}
+{"query": "SQL 想按部门分组求平均工资，再筛选出平均值大于 8000 的部门，语句怎么写", "label": "通用知识"}
+{"query": "网络请求返回 502 和 504 分别代表什么情况？", "label": "通用知识"}
+{"query": "MySQL 的 char 和 varchar 在存储和性能上有什么区别？", "label": "通用知识"}
+{"query": "前端 Promise 和 async/await 的关系是啥，是不是 async 就是 Promise 的语法糖？", "label": "通用知识"}
+{"query": "一个数先涨 20% 再降 20%，最后是原来的百分之多少？", "label": "通用知识"}
+{"query": "写个 C 程序，用 for 循环求 1 到 100 的和，顺便解释一下变量为什么要在循环外声明", "label": "通用知识"}
+{"query": "AI 里的强化学习和监督学习训练方式上有什么不同？", "label": "通用知识"}
+{"query": "这段 Python 代码报 IndexError: list index out of range，是哪里越界了？循环里用了 range(1, len(lst))", "label": "通用知识"}
+{"query": "计算 128 的二进制表示是多少，再转成八进制和十六进制", "label": "通用知识"}
+{"query": "帮我解个方程：3x + 5 = 2(x - 1) + 10，x 等于多少", "label": "通用知识"}
+{"query": "前端 CSS 的 flex 布局里 flex: 1 到底展开成哪几个属性？", "label": "通用知识"}
+{"query": "机器学习里 L1 正则和 L2 正则对权重的影响为什么不一样？", "label": "通用知识"}
+{"query": "Python 装饰器带参数的时候为什么要写三层函数嵌套，能拆开讲讲吗", "label": "通用知识"}
+{"query": "JavaScript 里 null 和 undefined 有啥区别，typeof null 为什么是 object？", "label": "通用知识"}
+{"query": "计算 17 的阶乘除以 15 的阶乘，结果是多少", "label": "通用知识"}
+{"query": "神经网络里的 batch normalization 和 layer normalization 区别在哪？", "label": "通用知识"}
+{"query": "想学前端开发，HTML、CSS、JavaScript 应该按什么顺序学，大概多久能上手做项目？", "label": "通用知识"}
+{"query": "这段 Java 代码报 NullPointerException，是在调用 list.size() 的时候，可能是什么原因？", "label": "通用知识"}
+{"query": "用 JavaScript 写一个防抖函数 debounce，支持立即执行选项。", "label": "通用知识"}
+{"query": "HTML 里 <script> 标签的 defer 和 async 属性有什么区别，对页面加载有什么影响？", "label": "通用知识"}
+{"query": "Java 的 HashMap 底层是怎么实现的，为什么扩容时容量要变成原来的两倍？", "label": "通用知识"}
+{"query": "Python 里 with 语句背后的上下文管理器原理是什么，怎么自己写一个？", "label": "通用知识"}
+{"query": "网络分层里 OSI 七层模型和 TCP/IP 四层模型怎么对应，实际开发中主要关注哪几层？", "label": "通用知识"}

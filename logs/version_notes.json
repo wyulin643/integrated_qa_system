@@ -1,0 +1,89 @@
+{
+  "V1": {
+    "title": "V1 — 原始数据（486 条，旧定义：IT 培训服务咨询）",
+    "definition": "专业咨询 = 与 IT 教育培训服务相关（课程/学费/师资/报名/校区等）；通用知识 = 数学计算、代码、概念原理、常识。",
+    "done": [
+      "使用原始数据集 model_generic_5000.json（486 条：通用知识 129 / 专业咨询 357）",
+      "实现两条训练路线：手写 PyTorch 训练循环版（finetune_query_classifier.py）和 HuggingFace Trainer 版（finetune_query_classifier_trainer.py）",
+      "模型：bert-base-chinese 主干 + BertForSequenceClassification(num_labels=2)；max_length=128、epochs=3、batch_size=8、lr=5e-5、weight_decay=0.01、warmup_steps=20、分层划分 80/20",
+      "兼容原项目旧 checkpoint：pytorch_model.bin 用 torch.load(weights_only=False) 加载，并把 LayerNorm 的 gamma/beta 映射成 weight/bias",
+      "建立训练日志（logs/training_log.jsonl / .md），回填 run-001-manual、run-002-trainer；run-003 为复跑验证"
+    ],
+    "problems": [
+      "手动版验证准确率 1.0000（98/98）、Trainer 版 0.9898（97/98），看起来过高",
+      "验证集只有 98 条且与训练集同一简单合成分布；类别不均衡（129 vs 357）",
+      "真实口语测试很差：例如「帮我推荐一门课」被判成通用知识；错例「运维需要学习Linux操作系统吗？」有标注歧义",
+      "没有独立测试集，不能用验证集代表真实线上准确率"
+    ],
+    "evaluations": [
+      "run-001-manual 验证准确率 1.0000（98 条，best_epoch=2, best_val_loss=0.0010）",
+      "run-002/003-trainer 验证准确率 0.9898（98 条，混淆矩阵 [[25,1],[0,72]]，错例：运维需要学习Linux操作系统吗？）"
+    ],
+    "next": "→ V2：怀疑数据量/类别均衡不足，按旧定义用 DeepSeek 做数据增强并做去重，扩到 1200 条（600/600）。"
+  },
+  "V2": {
+    "title": "V2 — 数据增强 + 均衡（旧定义，1200 条 600/600）",
+    "definition": "沿用 V1 旧定义（专业咨询 = IT 培训服务咨询）；数据由原 486 + LLM 增强构成。",
+    "done": [
+      "先试点每类生成 100 条，发现近义重复多；改进生成 Prompt 减少生活常识、增加边界样本",
+      "引入去重：字面相似度（字符 bigram Jaccard ≥0.72 / SequenceMatcher ≥0.85）+ bge-m3 embedding 余弦相似度 ≥0.88；调用本机 8003 embedding 服务",
+      "扩充并均衡到 1200 条（通用知识 600 / 专业咨询 600），生成 model_generic_v2.jsonl；原数据与 v1 模型保留",
+      "用 Trainer 在 v2 上训练两轮（run-004、run-005）"
+    ],
+    "problems": [
+      "验证准确率 0.9750（240 条），6 条错误全部是「专业咨询 → 通用知识」，会跳过 Milvus 检索，方向危险",
+      "更严重：对照真实知识库 ai_data 发现旧定义跑偏——原 357 条专业咨询里按科目统计：AI/大模型约 79、Java 68、测试 67、大数据 67、运维 75，而直接命中 ai_data 文档主题词的只有约 5 条",
+      "原数据中 318 条是其他学科培训/学费报名/校区师资等，ai_data 两份文档（AI 课程大纲 + LLM 基础知识）根本答不了",
+      "增强数据本身较简单，验证集指标偏乐观"
+    ],
+    "evaluations": [
+      "run-004/005-trainer 验证准确率 0.9750（240 条，120/120；混淆矩阵 [[120,0],[6,114]]，6 条专业→通用）"
+    ],
+    "next": "→ V3：重读 ai_data（人工智能就业课课程大纲 + LLM基础知识.pdf 12 页），把「专业咨询」重定义为可由 ai_data 两份文档回答的问题；用 LLM 审核原 486 条，保留 36 专业 / 132 通用 / 剔除 318；重建 1200 条 v3。"
+  },
+  "V3": {
+    "title": "V3 — 对齐 ai_data 文档重建定义（1200 条 600/600）",
+    "definition": "专业咨询 = 可由 ai_data 两份文档（AI 课程大纲 + LLM 基础知识）回答的问题；通用知识 = 数学/代码/常识等文档未覆盖内容。",
+    "done": [
+      "整理知识清单 data/v3/ai_data_knowledge_outline.md（课程大纲九阶段/项目/优势 + LLM背景/语言模型/N-gram/神经网络LM/Transformer/评估指标）",
+      "用 DeepSeek 批量审核原始 486 条（audit_original_486.csv），再按规则人工修正为 audit_original_486_reviewed.csv：专业咨询 36 / 通用知识 132 / 剔除 318（剔除项存 excluded_other_subject_or_service.jsonl）",
+      "基于文档生成 564 条专业咨询；通用知识 600 = 原 132 + 复用旧增强 468 → 生成 model_generic_v3.jsonl（1200 条，600/600）",
+      "Trainer 训练 v3（run-006）；把 8005 分类服务从旧模型切到 v3；写了 100 条模拟评测脚本并修正测试集主题偏斜（按主题均匀采样）"
+    ],
+    "problems": [
+      "验证集 0.9875（237/240）看起来很好，但 100 条模拟评测只有 0.8000（专业 recall 0.62，19 条专业→通用）",
+      "根因是标签重叠：LLM基础知识里的概念题（语言模型/Transformer/N-gram/BLEU/ROUGE/困惑度）既在知识库里、又能被通用大模型直接回答，模型把文档概念题也判成通用知识",
+      "两个标签混淆了「主题领域」和「是否需要检索」两个维度；模型还非常自信（p≈0.999）地判错",
+      "补充发现：训练通用知识里混入了 31 条 AI/ML/LLM 概念题，与专业知识在字面上高度相似，加重了混淆"
+    ],
+    "evaluations": [
+      "run-006-trainer 验证准确率 0.9875（240 条：通用 120 专业 120；混淆矩阵 [[118,2],[1,119]]，macro F1 0.9875）",
+      "v3 模拟 100 条测试：0.8000（49/50 通用正确，31/50 专业正确；专业→通用 19，通用→专业 1），文件：data/v3/sim_real_test_100_report.md"
+    ],
+    "next": "→ V4（方案 A）：消除标签重叠——专业咨询只保留「只问 AI 课程/大纲/阶段/项目/优势/就业」等必须查课程资料的问题；所有概念/原理/代码/数学/常识（包括 LLM/Transformer/N-gram/BLEU 等概念）归通用知识。"
+  },
+  "V4": {
+    "title": "V4 — 方案 A（专业咨询=课程咨询，通用知识=概念/原理/常识，1200 条 600/600）",
+    "definition": "专业咨询 = 只问 AI 课程/课程大纲/阶段/项目/课程优势/新增技术/就业方向/学习路径（必须查课程资料）；通用知识 = 所有概念/原理/代码/数学/常识（包含语言模型/Transformer/N-gram/BLEU/ROUGE/困惑度/过拟合/反向传播等 AI 概念）。",
+    "done": [
+      "重建 v4 数据集 model_generic_v4.jsonl（1200 条，600/600）：专业咨询 600 = 原保留 36 + 基于《人工智能就业课课程大纲》新生成 564 条课程咨询（data/v4/professional_new_course_grounded.jsonl）；通用知识 600 = 复用 v3 通用知识",
+      "训练脚本配置切到 v4（finetune_query_classifier.py / finetune_query_classifier_trainer.py 输出到 *_v4）",
+      "Trainer 训练 v4（run-007）：验证集 240 条（120/120），accuracy 0.9958，macro F1 0.9958，混淆矩阵 [[119,1],[0,120]]（专业咨询 120/120 全对）",
+      "8005 分类服务切换并重启到 v4 模型（health: model_path=/home/user9763/models/bert_query_classifier_trainer_v4）",
+      "写了标准 A 测试（test_v4_classifier_100.py）与多变人设测试（test_v4_classifier_100_varied.py）两套 100 条模拟评测"
+    ],
+    "problems": [
+      "标准 A 测试 100/100（50 课程咨询 + 50 通用含 AI 概念），但测试问法较直接，偏简单",
+      "多变人设 100 条测试 0.9300：6 条专业→通用全部是隐晦/省略/不出现「课程/大纲/阶段」关键词的问法（如「按阶段怎么划分」「从基础到实战几步」「学完能干啥工作」「能不能跳过前面」「是不是针对某个垂直行业」）",
+      "1 条通用→专业误判：TypeScript 类型系统学起来最绕的是哪部分？",
+      "多变测试里「隐晦/省略/错别字」人设生成返回 0/10（JSONL 格式异常），被普通题补齐，最难问法覆盖不足",
+      "模型仍偏依赖显式课程关键词，对省略主语的课程咨询表达泛化不足"
+    ],
+    "evaluations": [
+      "run-007-trainer 验证准确率 0.9958（240 条；混淆矩阵 [[119,1],[0,120]]；macro avg 0.9959/0.9958/0.9958）",
+      "v4 标准模拟 100 条：1.0000（混淆矩阵 [[50,0],[0,50]]）文件：data/v4/sim_real_test_100_report.md",
+      "v4 多变人设模拟 100 条：0.9300（通用 P0.8909/R0.9800/F0.9333；专业 P0.9778/R0.8800/F0.9263；混淆矩阵 [[49,1],[6,44]]；macro F1 0.9298）文件：data/v4/varied_test_100_report.md"
+    ],
+    "next": "→ V4.1（待做）：不把多变测试集用于训练；按 6 个漏判模式补充隐晦/省略课程关键词的课程咨询训练样本（如「一共几个阶段」「能不能跳过前面」「学完能投啥岗」），并补充技术学习/职业发展类通用知识负样本（如 TypeScript 学习问题）；重训后用同一份多变 100 条测试集复测，目标专业 recall ≥0.95。"
+  }
+}

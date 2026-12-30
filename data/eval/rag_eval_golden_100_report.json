@@ -1,0 +1,55 @@
+{
+  "total": 100,
+  "original_professional": 29,
+  "generated": 71,
+  "rejected_original_generic": [
+    "NLP方向的主要功能是什么？"
+  ],
+  "rejected_stats": {
+    "parse_failed": 0,
+    "quote_not_found": 0,
+    "duplicate": 5,
+    "not_professional": 27,
+    "invalid_field": 0
+  },
+  "accepted_per_chunk": {
+    "a1_p0": 2,
+    "a1_p1": 0,
+    "a1_p2": 0,
+    "a1_p3": 0,
+    "a1_p4": 0,
+    "a1_p5": 4,
+    "a1_p6": 2,
+    "a1_p7": 5,
+    "a2_p0": 13,
+    "a2_p1": 14,
+    "a2_p2": 14,
+    "a2_p3": 14,
+    "a2_p4": 12,
+    "a2_p5": 14,
+    "a2_p6": 13,
+    "a2_p7": 14,
+    "a2_p8": 14,
+    "a2_p9": 4
+  },
+  "selected_per_chunk": {
+    "a1_p0": 2,
+    "a1_p1": 0,
+    "a1_p2": 0,
+    "a1_p3": 0,
+    "a1_p4": 0,
+    "a1_p5": 4,
+    "a1_p6": 2,
+    "a1_p7": 5,
+    "a2_p0": 6,
+    "a2_p1": 6,
+    "a2_p2": 6,
+    "a2_p3": 6,
+    "a2_p4": 6,
+    "a2_p5": 6,
+    "a2_p6": 6,
+    "a2_p7": 6,
+    "a2_p8": 6,
+    "a2_p9": 4
+  }
+}

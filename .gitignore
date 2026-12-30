@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+*.egg-info/
+
+# 虚拟环境
+.venv/
+venv/
+
+# 本地配置与密钥（不要提交到 GitHub）
+config.ini
+.env
+*.local
+
+# 运行日志与进程文件（保留评估报告 / 训练日志等 md/jsonl 文件）
+*.log
+*.pid
+
+# IDE / 系统
+.idea/
+.vscode/
+.DS_Store

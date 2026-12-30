@@ -1,0 +1,100 @@
+{"query": "第八部分NLP项目2里知识图谱相关的知识点会讲哪些？", "expected_label": "专业咨询"}
+{"query": "课程第八部分NLP项目2主要是做一个什么项目？", "expected_label": "专业咨询"}
+{"query": "语言模型到底是什么意思？跟平时说的AI是同一个东西吗？", "expected_label": "通用知识"}
+{"query": "人工智能就业课和大厂合作这块，具体合作形式是什么？能给学生带来什么？", "expected_label": "专业咨询"}
+{"query": "过拟合到底是什么意思？怎么判断模型是过拟合了而不是单纯没训够？", "expected_label": "通用知识"}
+{"query": "求解方程 2x + 5 = 17，x 等于多少？", "expected_label": "通用知识"}
+{"query": "课程大纲里九个部分按顺序都学什么内容，能帮我列一下吗？", "expected_label": "专业咨询"}
+{"query": "语言模型里常说的困惑度 perplexity 到底衡量的是什么，数值越小就越好吗？", "expected_label": "通用知识"}
+{"query": "人工智能就业课新加了哪些技术栈？比如大模型相关的有没有？", "expected_label": "专业咨询"}
+{"query": "机器翻译评测时 BLEU 分数是越高越好吗，多高才算好，有没有参考标准？", "expected_label": "通用知识"}
+{"query": "预训练和微调有什么区别？为什么现在很多模型都先预训练再微调？", "expected_label": "通用知识"}
+{"query": "课程里提到垂直行业大模型，是指哪个方向的行业大模型？会带学生做实际项目吗？", "expected_label": "专业咨询"}
+{"query": "Python 里列表和元组到底有什么区别？什么时候该用哪个", "expected_label": "通用知识"}
+{"query": "Java 中 HashMap 和 TreeMap 的区别是什么，哪个查询更快？", "expected_label": "通用知识"}
+{"query": "N-gram 语言模型为什么会有数据稀疏问题，实际中一般怎么处理？", "expected_label": "通用知识"}
+{"query": "课程第九部分里RAG相关的知识点会讲哪些？", "expected_label": "专业咨询"}
+{"query": "课程培养目标里写的就业岗位具体有哪些？", "expected_label": "专业咨询"}
+{"query": "大语言模型的发展大致经历了哪几个阶段，从早期的统计语言模型到现在的LLM是怎么演变过来的？", "expected_label": "通用知识"}
+{"query": "ROUGE-N 和 ROUGE-L 的计算方式具体有什么不同，短文本评估时哪个更靠谱？", "expected_label": "通用知识"}
+{"query": "NLP自然语言处理基础这一部分会讲哪些技术或模型？", "expected_label": "专业咨询"}
+{"query": "第四部分机器学习会讲哪些算法？", "expected_label": "专业咨询"}
+{"query": "这门课第二部分有几个模块？分别是什么？", "expected_label": "专业咨询"}
+{"query": "第五部分深度学习基础主要讲哪些内容？", "expected_label": "专业咨询"}
+{"query": "Transformer 的注意力机制到底是怎么算的，Q、K、V 三个向量分别代表什么？", "expected_label": "通用知识"}
+{"query": "大数据方向入门应该先学 Hadoop 还是直接学 Spark，学习路线能给我排一下吗？", "expected_label": "通用知识"}
+{"query": "零基础学这门课，整体的学习路径是怎样的，先学什么后学什么？", "expected_label": "专业咨询"}
+{"query": "组会上汇报工作，领导总打断我，我该怎么调整表达顺序？", "expected_label": "通用知识"}
+{"query": "数据处理与统计分析这一部分会用到哪些工具和库？", "expected_label": "专业咨询"}
+{"query": "为什么冬天室内开暖气皮肤会特别干，有什么简单的办法缓解？", "expected_label": "通用知识"}
+{"query": "深度学习基础这一部分分成几个模块，分别学什么？", "expected_label": "专业咨询"}
+{"query": "课程优势一到四具体都指什么？能不能分别说说？", "expected_label": "专业咨询"}
+{"query": "这个人工智能就业课学完之后可以往哪些方向就业？", "expected_label": "专业咨询"}
+{"query": "用 Python 写一个函数，判断一个字符串是不是回文，怎么写比较简洁？", "expected_label": "通用知识"}
+{"query": "哈希表的查找时间复杂度为什么平均是 O(1)，最坏情况会怎样？", "expected_label": "通用知识"}
+{"query": "BLEU 和 ROUGE 这两个评估指标分别怎么算，适合用来评价什么任务？", "expected_label": "通用知识"}
+{"query": "第九部分大模型开发基础与项目主要讲什么内容？", "expected_label": "专业咨询"}
+{"query": "BLEU 分数是怎么算出来的，它为什么统计的是 n-gram 重叠，跟人工评价对不对得上？", "expected_label": "通用知识"}
+{"query": "一个圆的直径是 14，它的面积大约是多少？", "expected_label": "通用知识"}
+{"query": "新人入职第一周，有哪些职场常识是容易踩坑的？", "expected_label": "通用知识"}
+{"query": "人工智能就业课这次升级新增了哪些技术点？", "expected_label": "专业咨询"}
+{"query": "课程第六部分NLP自然语言处理基础分成几个模块，分别学什么？", "expected_label": "专业咨询"}
+{"query": "大模型语言进阶这一部分会讲注意力机制和Transformer吗？", "expected_label": "专业咨询"}
+{"query": "课程第七部分的NLP项目1会用到哪些技术？", "expected_label": "专业咨询"}
+{"query": "第七部分NLP项目1分成几个模块，分别学什么？", "expected_label": "专业咨询"}
+{"query": "第一部分聊天机器人实战是做什么项目？用的什么技术？", "expected_label": "专业咨询"}
+{"query": "反向传播算法是怎么算梯度的，链式法则在里面具体起到什么作用？", "expected_label": "通用知识"}
+{"query": "TCP 三次握手是怎么回事，为什么不是两次？", "expected_label": "通用知识"}
+{"query": "进程和线程有什么区别，多线程一定比多进程快吗？", "expected_label": "通用知识"}
+{"query": "学完这门人工智能就业课，能胜任哪些岗位？就业方向有哪些？", "expected_label": "专业咨询"}
+{"query": "课程第五部分会讲哪些神经网络模型？", "expected_label": "专业咨询"}
+{"query": "ROUGE 和 BLEU 到底有啥区别，做文本摘要评估是不是一般用 ROUGE？", "expected_label": "通用知识"}
+{"query": "第九部分AIAgent部分具体会学什么，会做哪些项目？", "expected_label": "专业咨询"}
+{"query": "报名这门课有赠送内容吗？赠送的都是什么？", "expected_label": "专业咨询"}
+{"query": "0.125 乘以 0.8 等于多少？", "expected_label": "通用知识"}
+{"query": "第一部分大模型语言基础都讲哪些内容？", "expected_label": "专业咨询"}
+{"query": "第七部分NLP项目1具体是做什么项目？", "expected_label": "专业咨询"}
+{"query": "前端写 JS 时，var、let、const 三个关键字的区别是什么？", "expected_label": "通用知识"}
+{"query": "学习率设太大和太小分别会发生什么，有没有比较实用的调参思路？", "expected_label": "通用知识"}
+{"query": "课程第二部分的进阶内容和第一部分基础部分有什么区别？", "expected_label": "专业咨询"}
+{"query": "数据库索引为什么用 B+ 树而不是二叉搜索树？", "expected_label": "通用知识"}
+{"query": "第三部分数据处理与统计分析主要讲哪些内容？", "expected_label": "专业咨询"}
+{"query": "人工智能就业课的课程定位是面向零基础还是有一定基础的人？", "expected_label": "专业咨询"}
+{"query": "课程大纲里说九个部分，那整体培养目标是怎么设定的？", "expected_label": "专业咨询"}
+{"query": "梯度消失和梯度爆炸是什么原因造成的，一般有哪些缓解办法？", "expected_label": "通用知识"}
+{"query": "Linux 运维需要掌握哪些基本技能，日常工作中最常用的是哪些命令？", "expected_label": "通用知识"}
+{"query": "大模型语言基础这一部分会讲到哪些知识点？", "expected_label": "专业咨询"}
+{"query": "测试工程师想转自动化测试，需要学哪些东西，大概多久能上手？", "expected_label": "通用知识"}
+{"query": "课程第八部分会用到Neo4j吗，具体在项目里怎么用？", "expected_label": "专业咨询"}
+{"query": "冰箱冷藏和冷冻的温度大概是多少，剩菜放多久算不安全？", "expected_label": "通用知识"}
+{"query": "第二部分大模型语言进阶具体讲哪些内容？", "expected_label": "专业咨询"}
+{"query": "这门人工智能就业课整体分为哪几个阶段？九个部分分别是什么？", "expected_label": "专业咨询"}
+{"query": "N-gram 里的 n 一般取多少？bigram 和 trigram 有什么区别，实际用的时候怎么选？", "expected_label": "通用知识"}
+{"query": "SQL 里 LEFT JOIN 和 INNER JOIN 有什么区别，能不能举个例子？", "expected_label": "通用知识"}
+{"query": "预训练和微调的区别是什么？为什么现在的大模型都要先预训练再微调？", "expected_label": "通用知识"}
+{"query": "1/3 + 1/4 等于多少？", "expected_label": "通用知识"}
+{"query": "开车遇到爆胎时，第一反应应该怎么做才不容易失控？", "expected_label": "通用知识"}
+{"query": "课程第三部分有几个模块，分别学什么？", "expected_label": "专业咨询"}
+{"query": "Transformer 里的自注意力机制是怎么计算的，Q、K、V 三个矩阵分别起什么作用？", "expected_label": "通用知识"}
+{"query": "学新东西老是看一遍就忘，有没有比较靠谱的复习节奏？", "expected_label": "通用知识"}
+{"query": "困惑度跟交叉熵损失之间是什么换算关系，能举个例子说明吗？", "expected_label": "通用知识"}
+{"query": "虚拟内存是干什么用的，页面置换算法有哪些常见选择？", "expected_label": "通用知识"}
+{"query": "课程第四部分机器学习有几个模块，分别是什么？", "expected_label": "专业咨询"}
+{"query": "第三部分有没有实战项目？具体是做什么的？", "expected_label": "专业咨询"}
+{"query": "微波炉加热食物时，金属餐具为什么不能用？", "expected_label": "通用知识"}
+{"query": "BERT 和 GPT 都是基于 Transformer 的，为什么一个擅长理解一个擅长生成？", "expected_label": "通用知识"}
+{"query": "这门课的培养目标是什么？学完能达到什么水平？", "expected_label": "专业咨询"}
+{"query": "从 1 加到 100 的和是多少？", "expected_label": "通用知识"}
+{"query": "BLEU 里的 n-gram 精确率是怎么理解的，为什么要加长度惩罚？", "expected_label": "通用知识"}
+{"query": "这门课的优势里，哪个对找工作帮助最大？", "expected_label": "专业咨询"}
+{"query": "L1 和 L2 正则化有什么本质区别，为什么 L1 容易产生稀疏解？", "expected_label": "通用知识"}
+{"query": "跟同事提不同意见的时候，怎样表达才不容易显得在挑刺？", "expected_label": "通用知识"}
+{"query": "课程大纲里说的“新增与升级技术”具体包含哪些内容？", "expected_label": "专业咨询"}
+{"query": "课程第一部分模块怎么安排的，大概有几节？", "expected_label": "专业咨询"}
+{"query": "第四部分机器学习课程内容主要讲什么？", "expected_label": "专业咨询"}
+{"query": "机器学习这一部分有没有实战项目？具体做什么？", "expected_label": "专业咨询"}
+{"query": "第六部分NLP自然语言处理基础主要讲哪些内容？", "expected_label": "专业咨询"}
+{"query": "N-gram 模型里的马尔可夫假设到底是什么意思？为什么只考虑前面几个词就够了？", "expected_label": "通用知识"}
+{"query": "听说课程升级到V6.0了，V6.0跟之前版本比新增了哪些技术或模块？", "expected_label": "专业咨询"}
+{"query": "相比上一版，这门课在技术模块上做了哪些升级？", "expected_label": "专业咨询"}
+{"query": "运维和开发哪个发展前景更好，从职业发展看该怎么选？", "expected_label": "通用知识"}
