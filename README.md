@@ -135,14 +135,16 @@ BM25 FAQ 搜索（MySQL faq 表 + Redis 缓存）
   - `context_precision`（上下文精确率）
   - `context_recall`（上下文召回率）
 
-最近一次 100 条评估结果（详情见 [logs/ragas_eval_report.md](logs/ragas_eval_report.md)）：
+最近一次 100 条评估结果（6:4 权重，详情见 [logs/ragas_eval_report.md](logs/ragas_eval_report.md)）：
 
 | 指标 | 平均分 |
 |---|---:|
-| faithfulness | 0.9562 |
-| answer_relevancy | 0.9573 |
+| faithfulness | 0.9636 |
+| answer_relevancy | 0.9587 |
 | context_precision | 0.9450 |
 | context_recall | 0.9800 |
+
+历史数据与实验版本记录见 [logs/experiment_log.md](logs/experiment_log.md)；混合检索权重对比见 [data/eval/experiments/weight_comparison.md](data/eval/experiments/weight_comparison.md)。
 
 ---
 
