@@ -1,0 +1,1022 @@
+{
+  "evaluated_at": "2026-12-30T16:49:22",
+  "llm_model": "deepseek-flash",
+  "embedding_service": "http://127.0.0.1:8003/embed",
+  "dataset": "/home/user9763/IT/integrated_qa_system/data/eval/ragas_eval_dataset.json",
+  "sample_count": 100,
+  "answer_normalization": "行尾无标点时补句号, 兼容 RAGAS Faithfulness 句子切分",
+  "metrics": {
+    "faithfulness": 0.9562,
+    "answer_relevancy": 0.9573,
+    "context_precision": 0.945,
+    "context_recall": 0.98,
+    "valid_counts": {
+      "faithfulness": 100,
+      "answer_relevancy": 100,
+      "context_precision": 100,
+      "context_recall": 100
+    }
+  },
+  "per_sample": [
+    {
+      "id": 1,
+      "ragas_index": 1,
+      "question": "人工智能就业课的课程版本是什么？",
+      "ground_truth": "V6.0",
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 2,
+      "ragas_index": 2,
+      "question": "课程的一句话概括是什么？",
+      "ground_truth": "解锁「大模型」新技能成就「高薪AI」人才。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9579,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 3,
+      "ragas_index": 3,
+      "question": "课程优势有哪些？",
+      "ground_truth": "热门岗位覆盖、与大厂深入合作、定制垂直行业大模型、覆盖NLP和大模型解决方案。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9473,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 4,
+      "ragas_index": 4,
+      "question": "大模型方向的岗位职责是什么？",
+      "ground_truth": "设计、实现和优化大规模深度学习模型，包括数据预处理、模型架构设计、训练调优、性能优化和模型部署。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 5,
+      "ragas_index": 5,
+      "question": "课程与大厂合作有什么优势？",
+      "ground_truth": "共建大模型课程，掌握前沿技术，增强就业竞争力。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9971,
+      "context_precision": 0.5,
+      "context_recall": 1.0
+    },
+    {
+      "id": 6,
+      "ragas_index": 6,
+      "question": "课程新增了哪些技术？",
+      "ground_truth": "大模型开发基础与项目、机器学习、自然语言处理项目1、自然语言处理项目。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9072,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 7,
+      "ragas_index": 7,
+      "question": "赠送内容包括哪些？",
+      "ground_truth": "图像分析基础、多模态大模型综合项目。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.8579,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 8,
+      "ragas_index": 8,
+      "question": "大模型语言基础阶段可以解决什么现实问题？",
+      "ground_truth": "熟练掌握人工智能Python语言，建立编程思维，完成基础程序编写。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9972,
+      "context_precision": 0.5,
+      "context_recall": 1.0
+    },
+    {
+      "id": 9,
+      "ragas_index": 9,
+      "question": "Python基础模块包含哪些技术要点？",
+      "ground_truth": "变量、注释、标识符和关键字、输入输出、数据类型转换。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.8568,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 10,
+      "ragas_index": 10,
+      "question": "Python判断语句模块的技术要点是什么？",
+      "ground_truth": "if判断语句语法格式、比较/关系运算符。",
+      "faithfulness": 0.75,
+      "answer_relevancy": 0.9789,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 11,
+      "ragas_index": 11,
+      "question": "循环进阶与字符串容器模块包含哪些内容？",
+      "ground_truth": "while语句语法格式、while循环嵌套、break和continue、while循环案例、for循环、字符串定义语法格式、字符串遍历、下标和切片、字符串常见操作。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 12,
+      "ragas_index": 12,
+      "question": "Python容器模块的技术要点有哪些？",
+      "ground_truth": "列表语法格式、列表遍历、列表常见操作、列表嵌套、列表推导式、元组语法格式、元组操作、字典语法格式、字典常见操作、字典遍历。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.994,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 13,
+      "ragas_index": 13,
+      "question": "Python函数模块的核心内容是什么？",
+      "ground_truth": "函数概念和作用、函数定义、调用、函数参数、返回值、注释、嵌套调用、可变和不可变类型、局部变量、全局变量、组包和拆包、引用。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9703,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 14,
+      "ragas_index": 14,
+      "question": "Python文件操作模块的技术要点是什么？",
+      "ground_truth": "文件的打开与关闭、文件的读写、文件和目录操作及案例、os模块文件与目录相关操作。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9717,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 15,
+      "ragas_index": 15,
+      "question": "Python异常处理模块包含哪些内容？",
+      "ground_truth": "异常概念、异常捕获、异常传递、模块介绍、模块导入、包的概念、包的导入、模块中的__all_、模块中的_name_。",
+      "faithfulness": 0.7143,
+      "answer_relevancy": 0.9499,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 16,
+      "ragas_index": 16,
+      "question": "聊天机器人实战项目使用了哪些框架？",
+      "ground_truth": "Streamlit和LangChain。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 17,
+      "ragas_index": 17,
+      "question": "Streamlit在聊天机器人项目中的作用是什么？",
+      "ground_truth": "提供简洁易用的界面设计。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 18,
+      "ragas_index": 18,
+      "question": "LangChain在聊天机器人项目中的作用是什么？",
+      "ground_truth": "负责对话逻辑和任务链执行，支持定制化对话流程和知识库查询。",
+      "faithfulness": 0.6667,
+      "answer_relevancy": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 19,
+      "ragas_index": 19,
+      "question": "聊天机器人项目可以应用于哪些场景？",
+      "ground_truth": "客户服务、学习助手、知识管理。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9699,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 20,
+      "ragas_index": 20,
+      "question": "NLP自然语言处理基础阶段在课程中的第几部分？",
+      "ground_truth": "第六部分",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9704,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 21,
+      "ragas_index": 21,
+      "question": "自然语言处理项目1在课程中的位置是？",
+      "ground_truth": "第七部分",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9974,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 22,
+      "ragas_index": 22,
+      "question": "大模型开发基础与项目在课程中的位置是？",
+      "ground_truth": "第九部分",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9246,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 23,
+      "ragas_index": 23,
+      "question": "课程的整体内容目录包含哪些部分？",
+      "ground_truth": "大模型语言基础、大模型语言进阶、数据处理与统计分析、机器学习、深度学习基础、NLP自然语言处理基础、自然语言处理项目1、自然语言处理项目2、大模型开发基础与项目。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 24,
+      "ragas_index": 24,
+      "question": "大模型语言基础阶段的核心竞争力是什么？",
+      "ground_truth": "掌握Python开发环境基本配置、运算符、表达式、流程控制语句、容器等的使用、字符串的基本操作、函数的定义及使用、熟悉异常捕获的基本流程及使用方式。",
+      "faithfulness": 0.5263,
+      "answer_relevancy": 0.9781,
+      "context_precision": 0.0,
+      "context_recall": 0.0
+    },
+    {
+      "id": 25,
+      "ragas_index": 25,
+      "question": "聊天机器人项目的核心竞争力有哪些？",
+      "ground_truth": "了解Streamlit作用及Streamlit框架的安装、基于Streamlit完成chatgpt界面设计、了解LangChain框架的作用及组成、基于LangChain完成通义模型调用、基于LangChain和Streamlit完成chatgpt机器人案例开发。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9935,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 26,
+      "ragas_index": 26,
+      "question": "课程为什么适合AI行业入门者？",
+      "ground_truth": "针对人工智能开发门槛高、入门难的问题，推出全新升级的V6.0课程，提供更适宜的入门途径。",
+      "faithfulness": 0.9545,
+      "answer_relevancy": 0.9557,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 27,
+      "ragas_index": 27,
+      "question": "课程如何帮助学员成为大模型应用开发人才？",
+      "ground_truth": "通过机器学习技术栈完成数据挖掘任务，深度学习技术栈完成NLP和大模型开发任务，成为懂AI、能实战的大模型应用开发人才。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 28,
+      "ragas_index": 28,
+      "question": "机器学习在课程中的位置是？",
+      "ground_truth": "第四部分",
+      "faithfulness": 0.6667,
+      "answer_relevancy": 0.9975,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 29,
+      "ragas_index": 29,
+      "question": "深度学习基础在课程中的位置是？",
+      "ground_truth": "第五部分",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9936,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 30,
+      "ragas_index": 30,
+      "question": "语言模型的第一阶段典型代表有哪些？",
+      "ground_truth": "BERT、GPT、XLNet等。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9993,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 31,
+      "ragas_index": 31,
+      "question": "课程中用什么指标来评估系统生成的文本质量？",
+      "ground_truth": "使用BLEU和ROUGE指标，例如ROUGE-1，并可计算ROUGE-2、ROUGE-L、ROUGE-S等评分来综合评估生成文本质量。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.996,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 32,
+      "ragas_index": 32,
+      "question": "课程中ROUGE指标怎么安装和使用？",
+      "ground_truth": "先通过pip install rouge安装，再用from rouge import Rouge导入，调用rouge.get_scores计算ROUGE指标。",
+      "faithfulness": 0.9333,
+      "answer_relevancy": 0.9395,
+      "context_precision": 0.5,
+      "context_recall": 1.0
+    },
+    {
+      "id": 33,
+      "ragas_index": 33,
+      "question": "课程中困惑度（PPL）的Python实现示例最终输出的困惑度是多少？",
+      "ground_truth": "困惑度为 0.0002296。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_precision": 0.5,
+      "context_recall": 1.0
+    },
+    {
+      "id": 34,
+      "ragas_index": 34,
+      "question": "人工智能开发V6.0课程主要培养什么类型的人才？",
+      "ground_truth": "培养大模型应用型开发人才，帮助学员成为懂AI、能实战的大模型应用开发人才。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9879,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 35,
+      "ragas_index": 35,
+      "question": "课程第一部分大模型语言基础能解决什么现实问题？",
+      "ground_truth": "熟练掌握人工智能Python语言，建立编程思维，使学员能够熟练使用Python技术完成基础程序编写。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9912,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 36,
+      "ragas_index": 36,
+      "question": "课程中的智能聊天机器人项目结合了哪些技术？",
+      "ground_truth": "结合了Streamlit和LangChain，Streamlit提供界面，LangChain负责对话逻辑和任务链执行。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 37,
+      "ragas_index": 37,
+      "question": "课程第三部分数据处理与统计分析中，Linux模块要求掌握哪些内容？",
+      "ground_truth": "Linux命令使用、Linux命令选项的使用、Linux权限管理。",
+      "faithfulness": 0.8,
+      "answer_relevancy": 0.8047,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 38,
+      "ragas_index": 38,
+      "question": "第五部分深度学习基础要解决什么现实问题？",
+      "ground_truth": "掌握深度学习基础及神经网络经典算法；掌握全球热门的PyTorch技术。",
+      "faithfulness": 0.75,
+      "answer_relevancy": 0.9734,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 39,
+      "ragas_index": 39,
+      "question": "课程第六部分NLP自然语言处理基础要求掌握哪些核心竞争力？",
+      "ground_truth": "掌握NLP领域前沿技术解决方案、了解应用场景、掌握原理和实现、掌握传统序列模型与非序列模型方案、能用pytorch搭建神经网络，并构建翻译、文本生成、文本分类等模型，胜任多数企业NLP工程师职位。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9618,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 40,
+      "ragas_index": 40,
+      "question": "课程第七部分自然语言处理项目1要解决哪些现实问题？",
+      "ground_truth": "海量文本快速分类基线模型解决方案、基于预训练模型优化的解决方案、模型量化优化、模型剪枝优化、模型知识蒸馏优化、主流迁移学习模型微调优化等解决方案。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9866,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 41,
+      "ragas_index": 41,
+      "question": "课程中模型量化模块主要做什么？",
+      "ground_truth": "实现对大型预训练模型的量化，并对比原始模型与量化模型的差异。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9921,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 42,
+      "ragas_index": 42,
+      "question": "第九部分大模型开发基础与项目阶段要求了解哪些大语言模型相关内容？",
+      "ground_truth": "了解大语言模型的主要方法与主要架构，了解主流大模型。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9884,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 43,
+      "ragas_index": 43,
+      "question": "课程中提示词工程模块包含哪些内容？",
+      "ground_truth": "包含提示词工程简介、清洗的指令形式构造方法、文本参考和拆分子任务、给模型思考和借助外部工具方法、Few-shot和Zero-shot思想。",
+      "faithfulness": 0.8333,
+      "answer_relevancy": 0.0,
+      "context_precision": 0.0,
+      "context_recall": 0.0
+    },
+    {
+      "id": 44,
+      "ragas_index": 44,
+      "question": "语言模型发展的第三阶段有什么特点？",
+      "ground_truth": "走向AIGC时代，模型参数规模步入千万亿，架构为自回归架构，大模型走向对话式、生成式、多模态时代，更注重与人类交互对齐。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.8975,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 45,
+      "ragas_index": 45,
+      "question": "BLEU指标在课程中是如何计算的？",
+      "ground_truth": "通过cumulative_bleu函数分别计算1-gram、2-gram、3-gram和4-gram的BLEU分数。",
+      "faithfulness": 0.9333,
+      "answer_relevancy": 0.9872,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 46,
+      "ragas_index": 46,
+      "question": "课程中匹配度计算示例的预测文本和目标文本是什么？",
+      "ground_truth": "预测文本是It is a nice day today，目标文本是Today is a nice day。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9781,
+      "context_precision": 0.5,
+      "context_recall": 1.0
+    },
+    {
+      "id": 47,
+      "ragas_index": 47,
+      "question": "课程中计算困惑度时，对数是以什么为底计算的？",
+      "ground_truth": "以2为底计算。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 48,
+      "ragas_index": 48,
+      "question": "自然语言处理（NLP）方向主要能实现哪些功能？",
+      "ground_truth": "通过处理和分析文本数据，实现语言翻译、情感分析、自动摘要、聊天机器人等功能。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 49,
+      "ragas_index": 49,
+      "question": "大模型语言基础阶段要求掌握哪些Python开发环境相关能力？",
+      "ground_truth": "掌握Python开发环境基本配置。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9675,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 50,
+      "ragas_index": 50,
+      "question": "这个智能聊天机器人项目适用于哪些场景？",
+      "ground_truth": "适用于客户服务、学习助手、知识管理等多种场景。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 51,
+      "ragas_index": 51,
+      "question": "MySQL基础模块包含哪些技术要点？",
+      "ground_truth": "数据库概念和作用、MySQL数据类型、数据完整性和约束、数据库和表基本操作命令。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 52,
+      "ragas_index": 52,
+      "question": "第五部分深度学习基础要求掌握哪些核心竞争力？",
+      "ground_truth": "包括Pytorch工具处理神经网络关键点、神经网络基础知识、反向传播原理、深度学习正则化与算法优化、卷积神经网络（CNN）和循环神经网络（RNN）。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9802,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 53,
+      "ragas_index": 53,
+      "question": "课程中NLP自然语言处理基础模块包含哪些技术要点？",
+      "ground_truth": "自然语言处理的概念、发展简史和应用场景。",
+      "faithfulness": 0.9818,
+      "answer_relevancy": 0.9516,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 54,
+      "ragas_index": 54,
+      "question": "课程第七部分自然语言处理项目1要求掌握哪些核心竞争力？",
+      "ground_truth": "基于大规模业务留存数据构建快速文本分类系统、基于推荐系统分频道投递需求快速搭建短文本精准分类投递模型、基于随机森林和FastText搭建快速基线模型、基于BERT的迁移学习优化模型搭建、神经网络量化/剪枝/知识蒸馏优化与测试等。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9842,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 55,
+      "ragas_index": 55,
+      "question": "课程中模型剪枝模块包含哪些剪枝类型？",
+      "ground_truth": "包含主流的对特定网络模块的剪枝、多参数模块的剪枝、全局剪枝、用户自定义剪枝，并包含处理细节和理论知识。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 56,
+      "ragas_index": 56,
+      "question": "第九部分要求理解向量知识库的什么内容？",
+      "ground_truth": "理解向量知识库的基本概念和技术原理。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.7753,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 57,
+      "ragas_index": 57,
+      "question": "课程中基于ChatGLM实现金融文本分类和金融信息抽取属于哪个模块？",
+      "ground_truth": "属于大模型在金融业务领域的实践模块。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9716,
+      "context_precision": 0.5,
+      "context_recall": 1.0
+    },
+    {
+      "id": 58,
+      "ragas_index": 58,
+      "question": "课程里BLEU计算示例的预测文本是什么？",
+      "ground_truth": "预测文本是[\"This\", \"is\", \"some\", \"generated\", \"text\"]。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_precision": 0.5,
+      "context_recall": 1.0
+    },
+    {
+      "id": 59,
+      "ragas_index": 59,
+      "question": "课程中困惑度计算示例使用的语料库包含哪几个句子？",
+      "ground_truth": "包含 I have a pen、He has a book、She has a cat 三个句子。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9933,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 60,
+      "ragas_index": 60,
+      "question": "课程中机器学习技术栈主要用来完成什么任务？",
+      "ground_truth": "以机器学习技术栈完成数据挖掘任务。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9571,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 61,
+      "ragas_index": 61,
+      "question": "课程第一部分要求掌握哪些Python基础语法内容？",
+      "ground_truth": "掌握运算符、表达式、流程控制语句、容器等的使用。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9922,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 62,
+      "ragas_index": 62,
+      "question": "课程中该聊天机器人项目具备哪些优势？",
+      "ground_truth": "具备快速开发、高度可定制和强扩展性的优势。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9788,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 63,
+      "ragas_index": 63,
+      "question": "单表查询与多表查询模块涉及哪些查询和操作内容？",
+      "ground_truth": "表数据操作命令、where子句、分组聚合、连接查询、外键的使用。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 64,
+      "ragas_index": 64,
+      "question": "Pytorch深度学习框架模块包含哪些技术要点？",
+      "ground_truth": "包含深度学习发展历史、张量运算、反向传播、梯度与自动梯度、参数更新、数据加载器。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9922,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 65,
+      "ragas_index": 65,
+      "question": "课程中文本处理的基本方法模块包含哪些技术要点？",
+      "ground_truth": "虚拟环境的配置和安装、文本处理基本方法类型、jieba分词、命名实体识别的原理。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.8547,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 66,
+      "ragas_index": 66,
+      "question": "课程第七部分自然语言处理项目1包含哪些模块？",
+      "ground_truth": "包含基线模型1.0、基线模型2.0和迁移学习优化三个模块。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9942,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 67,
+      "ragas_index": 67,
+      "question": "课程中迁移学习微调模块具体做什么？",
+      "ground_truth": "进行BERT模型微调。",
+      "faithfulness": 0.8,
+      "answer_relevancy": 0.9949,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 68,
+      "ragas_index": 68,
+      "question": "第九部分要求掌握哪些大模型开发框架和技术？",
+      "ground_truth": "掌握Langchain开发框架，掌握RAG检索增强技术。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9869,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 69,
+      "ragas_index": 69,
+      "question": "课程中基于GPT2模型搭建聊天机器人项目包含哪些内容？",
+      "ground_truth": "包含GPT2实现聊天机器人项目和基于Flask开发网页界面。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 70,
+      "ragas_index": 70,
+      "question": "课程中PPL的基本思想是什么？",
+      "ground_truth": "给测试集句子赋予较高概率值的语言模型较好；训练好的模型在测试集上的概率越高越好。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.8182,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 71,
+      "ragas_index": 71,
+      "question": "课程中困惑度计算示例的unigram语言模型里，单词a的概率是多少？",
+      "ground_truth": "a的概率是3/12。",
+      "faithfulness": 0.5,
+      "answer_relevancy": 0.9966,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 72,
+      "ragas_index": 72,
+      "question": "课程中深度学习技术栈主要用来完成什么任务？",
+      "ground_truth": "以深度学习技术栈完成NLP自然语言处理与大模型开发任务。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9619,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 73,
+      "ragas_index": 73,
+      "question": "大模型语言基础阶段对字符串操作有什么要求？",
+      "ground_truth": "掌握字符串的基本操作。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9839,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 74,
+      "ragas_index": 74,
+      "question": "课程中基于LangChain要完成什么模型调用？",
+      "ground_truth": "基于LangChain完成通义模型调用。",
+      "faithfulness": 0.6667,
+      "answer_relevancy": 0.7795,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 75,
+      "ragas_index": 75,
+      "question": "Python数分入门模块包含哪些内容？",
+      "ground_truth": "Anaconda、Jypyter、Python数据分析。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 76,
+      "ragas_index": 76,
+      "question": "神经网络基础模块中神经网络基础部分讲了哪些内容？",
+      "ground_truth": "讲神经网络的构成、激活函数、损失函数、优化方法及正则化。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9929,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 77,
+      "ragas_index": 77,
+      "question": "课程中文本张量的表示方法模块包含哪些技术要点？",
+      "ground_truth": "one-hot词向量原理与实现、word2vec-cbow模型原理、word2vec-skipgram模型原理、基于fasttext实现word2vec词向量训练、word Embedding原理与实现。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9022,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 78,
+      "ragas_index": 78,
+      "question": "课程第七部分自然语言处理项目1的基线模型1.0模块包含哪些内容？",
+      "ground_truth": "包含项目背景介绍和实现基于随机森林的基线模型1.0。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.996,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 79,
+      "ragas_index": 79,
+      "question": "课程中模型的知识蒸馏模块包含哪些内容？",
+      "ground_truth": "详细解析知识蒸馏的原理和意义，并实现知识蒸馏模型的搭建，对比知识蒸馏后的新模型的优异表现，并做详细的对比测试。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 80,
+      "ragas_index": 80,
+      "question": "第九部分对大模型微调和部署上线有什么要求？",
+      "ground_truth": "掌握大模型主要微调方法，掌握大模型评价指标及模型部署上线。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9507,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 81,
+      "ragas_index": 81,
+      "question": "课程中新零售行业评价决策系统实战包含哪些技术方法？",
+      "ground_truth": "包含实现新零售文本评价项目、PET方法、BERT+PET模型、BERT+P-Tuning和P-Tuning。",
+      "faithfulness": 0.8889,
+      "answer_relevancy": 0.9638,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 82,
+      "ragas_index": 82,
+      "question": "课程中LLM背景知识小节介绍了哪两类语言模型？",
+      "ground_truth": "介绍了基于统计的N-gram模型，以及深度学习的神经网络模型。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 83,
+      "ragas_index": 83,
+      "question": "课程优势三的定制垂直行业大模型专项领域赋能有什么目标？",
+      "ground_truth": "打造就业速度快、就业薪资高的专精AI大模型人才。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.971,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 84,
+      "ragas_index": 84,
+      "question": "课程第一部分对函数学习的要求是什么？",
+      "ground_truth": "掌握函数的定义及使用。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 85,
+      "ragas_index": 85,
+      "question": "课程中基于Streamlit要完成什么界面设计？",
+      "ground_truth": "基于Streamlit完成chatgpt界面设计。",
+      "faithfulness": 0.5,
+      "answer_relevancy": 0.9368,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 86,
+      "ragas_index": 86,
+      "question": "Numpy矩阵运算库模块要求掌握哪些内容？",
+      "ground_truth": "Numpy运算优势、数组属性和形状，Numpy数组基本操作，Numpy数组运算和矩阵乘法。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 87,
+      "ragas_index": 87,
+      "question": "神经网络基础模块中反向传播原理部分包含哪些内容？",
+      "ground_truth": "包含梯度下降算法、链式法则、反向传播算法、改善反向传播算法性能的迭代法。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 88,
+      "ragas_index": 88,
+      "question": "课程中文本数据分析、特征处理与数据增强模块包含哪些技术要点？",
+      "ground_truth": "获取标签数量分布、句子长度分布、正负样本长度散点分布、不同词汇总数统计、词云、n-gram特征、文本长度规范及其作用、回译数据增强方法实现文本扩增。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9067,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 89,
+      "ragas_index": 89,
+      "question": "课程第七部分自然语言处理项目1的基线模型2.0模块做什么？",
+      "ground_truth": "实现基于FastText的基线模型2.0。",
+      "faithfulness": 0.75,
+      "answer_relevancy": 0.9771,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 90,
+      "ragas_index": 90,
+      "question": "第八部分自然语言处理项目2是什么阶段的项目？",
+      "ground_truth": "第八部分（项目阶段）的自然语言处理项目2。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9802,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 91,
+      "ragas_index": 91,
+      "question": "第九部分可掌握的核心竞争力中，Prompt-Engineering实践对应哪项能力？",
+      "ground_truth": "大模型 Prompt-Engineering 实践。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.996,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 92,
+      "ragas_index": 92,
+      "question": "课程优势四覆盖了哪些解决方案和技术栈？",
+      "ground_truth": "覆盖NLP、大模型解决方案和经典技术栈。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.93,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 93,
+      "ragas_index": 93,
+      "question": "大模型语言基础阶段是否包含异常处理内容？",
+      "ground_truth": "包含，要求熟悉异常捕获的基本流程及使用方式。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9153,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 94,
+      "ragas_index": 94,
+      "question": "课程中关于Streamlit框架的学习目标是什么？",
+      "ground_truth": "了解Streamlit作用及Streamlit框架的安装。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9833,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 95,
+      "ragas_index": 95,
+      "question": "Pandas数据清洗模块中数据组合部分包含哪些操作？",
+      "ground_truth": "Pandas数据组合的concat连接、merge数据、join。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 96,
+      "ragas_index": 96,
+      "question": "深度学习正则化与算法优化部分涉及哪些方法？",
+      "ground_truth": "涉及L1、L2、DropOut、BN、SGD、RMSProp、Adagrad、Adam。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9964,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 97,
+      "ragas_index": 97,
+      "question": "课程中RNN系列模型模块包含哪些技术要点？",
+      "ground_truth": "RNN模型原理、类别与结构分析，LSTM模型结构分析，Bi-LSTM模型原理介绍，使用Pytorch构建LSTM模型，GRU模型结构分析，Bi-GRU模型原理介绍。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 98,
+      "ragas_index": 98,
+      "question": "课程第七部分自然语言处理项目1的迁移学习优化模块包含什么内容？",
+      "ground_truth": "实现基于BERT的迁移学习模型搭建和训练，并对比模型关键指标的提升。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9956,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 99,
+      "ragas_index": 99,
+      "question": "自然语言处理项目2可解决哪些现实问题？",
+      "ground_truth": "包括智能搜索优化、医疗诊断与研发、高效知识存储与查询、智能问答系统、异构数据整合。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9994,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": 100,
+      "ragas_index": 100,
+      "question": "第九部分提到基于Functioncall可以打造什么？",
+      "ground_truth": "基于Functioncall打造个人专属助手。",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.7663,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    }
+  ]
+}
